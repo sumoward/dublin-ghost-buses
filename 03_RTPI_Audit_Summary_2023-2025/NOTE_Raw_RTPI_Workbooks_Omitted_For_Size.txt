@@ -1,0 +1,11 @@
+﻿NOTE ON LIGHTWEIGHT STARTER PACK (EMAIL-FRIENDLY <10 MB)
+========================================================
+This starter ZIP includes all 5 FOI decisions & schedules (including the leaked NTA
+internal email chain), all Route 14 Lost KM / EWT spreadsheets, the Feb 2023-2025
+Running Times Export, all official NTA Reliability & Punctuality PDFs, Shay Brennan TD's
+Left Waiting report, all 7 original Google Docs, all 32 email threads, and the complete
+11-quarter RTPI audit summary table (NTA_RTPI_11_Quarter_Audit_Analysis_2023-2025.md).
+
+The 11 raw quarterly Tracsis RTPI Excel workbooks (~40 MB combined due to embedded
+screenshots) are omitted here solely to keep this ZIP well under Gmail's 25 MB attachment
+limit, and are available in the full archive (NTA_Dublin_Bus_Complete_Evidence_Pack_2026-12-08.zip).

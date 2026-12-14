@@ -1,0 +1,100 @@
+# Thread 19c2ed6d9d7aad46 (1 messages)
+
+## Message 1 (ID: 19c2ed6d9d7aad46)
+- **Date:** Thu, 5 Feb 2026 17:25:52 +0000
+- **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
+- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
+- **Subject:** NTA: Acknowledgement of your FOI request 2026-0030
+- **Attachments:** image001.png [image/png, 36044B]
+
+Re: Acknowledgement of your FOI request 2026-0030
+
+Dear Mr Ward,
+
+I refer to your FOI request under the Freedom of Information Act 2014 for records held by this FOI body. Your request was received on Wednesday 21 January 2026. Due to the nature of your request seeking records from different directorates, this request FOI 2026-0030 seeks the following:
+
+"[1.] All data concerning the reliability and frequency of the Route 14 bus service over the past year, with particular attention to "lost kilometres" or cancelled services during the time periods 07:30-09:00 and 15:00-17:00."
+
+A separate decision has issued for FOI 2026-0042 which sought:
+
+[2.] Any reports or internal correspondence discussing defects and "ghost bus" occurrences within the TFI Live app.
+[3.] The metrics utilised by the National Transport Authority to assess the effectiveness of the TFI Live app in providing accurate real-time information to passengers using the Route 14 service."
+
+A final decision on your request would normally be sent to you within 4 weeks, where a week is defined as 5 working days excluding the weekend and public holidays. Due to the St Brigid's Day Public Holiday on Monday 2 February 2026, this means that you can expect a decision letter to issue not later than Thursday 19 February 2026.
+
+There are some limited situations under the FOI Act which could mean that the period for a final decision may be longer than this 4-week period. If this occurs in the case of your request, you will be advised promptly in writing setting out the reason and the new decision date.
+
+Should our final decision not reach you on time, please feel free to contact the decision maker named above to discuss any problems that may have arisen. If you have not heard from us once the allotted time has expired, you are automatically entitled to appeal for a review of the matter. This review proceeds on the legal basis that the initial request is considered to be refused once the specified time for responding to it has expired. The review is a full and new examination of the matter carried out by a more senior member of staff.
+
+In the event that you need to request such a review, you can do so by writing to FOI Unit, National Transport Authority, Haymarket House, Smithfield, Dublin 7, D07 CF98, or alternatively by sending an e-mail to foi@nationaltransport.ie<mailto:foi@nationaltransport.ie>. You should state that you are seeking this review because an initial decision was not sent to you within the time allowed for a response. In that event, you would normally have 4 weeks (after the initial decision should have been sent to you) in which to make the appeal. Consideration will be given to late applications in appropriate circumstances.
+
+Please do not hesitate to contact me if you have any queries in respect of this request.
+
+Yours sincerely,
+
+Neil Doherty
+Senior Public Affairs Officer
+
+
+[cid:image001.png@01DC96C4.79984150]
+
+
+
+From: Brian Ward <brian.g.ward@gmail.com>
+Sent: Wednesday 21 January 2026 12:12
+To: Info <Info@nationaltransport.ie>; Hugh Creegan <Hugh.Creegan@nationaltransport.ie>; Derek Malone <Derek.Malone@nationaltransport.ie>
+Cc: Shay Brennan <shay.brennan@oireachtas.ie>; sinead.gibney@oireachtas.ie; maeve.oconnell@oireachtas.ie; Neale Richmond <neale.richmond@oireachtas.ie>; Ballinteer Educate Together National School <info@ballinteeretns.ie>
+Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
+
+You don't often get email from brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
+CAUTION: This email originated from outside of the organization. Do not click links or open attachments unless you recognize the sender and know the content is safe.
+
+
+Dear Hugh,
+
+I wish to record a complaint about the persistent unreliability of the Route 14 bus service. The current condition of this service has deteriorated to such an extent that it is no longer a mere inconvenience to commuters residing in the Ballinteer area.
+
+Unreliability and the Issue of "Ghost Buses"
+
+
+During peak school hours, the Route 14 service is often absent. A recurring problem has emerged where buses scheduled to arrive simply disappear from the TFI Live app. These so-called "ghost buses" are shown as "Live" on the tracking screen but vanish moments before their expected arrival, leaving parents, children and older students stranded at bus stops.
+
+It has become evident that the published timetable for the Route 14 bus is largely aspirational and does not accurately reflect the reality of service delivery. Furthermore, the TFI Live app is currently an unreliable resource and fails to provide commuters with accurate or useful information, instead offering false hope.
+
+Impact on Educational Outcomes
+
+The Ballinteer Educate Together and other schools on this route along with there students, are being unfairly affected by this ongoing failure in public transport.
+
+The consequences of missed or cancelled buses include:
+
+Children arriving late for school and missing crucial morning lessons.
+Students left waiting at bus stops in cold and dark conditions for extended periods.
+The increased stress and uncertainty resulting from unreliable transport, which negatively impacts both the educational environment and the well-being of local children.
+
+Freedom of Information (FOI) Request
+
+In accordance with the Freedom of Information Act 2014, I am formally requesting access to the following records:
+
+All data concerning the reliability and frequency of the Route 14 bus service over the past year, with particular attention to "lost kilometres" or cancelled services during the time periods 07:30-09:00 and 15:00-17:00.
+Any reports or internal correspondence discussing defects and "ghost bus" occurrences within the TFI Live app.
+The metrics utilised by the National Transport Authority to assess the effectiveness of the TFI Live app in providing accurate real-time information to passengers using the Route 14 service.
+The residents of Ballinteer and their children are entitled to a public transport system that is reliable and effective. I request a prompt response outlining the measures being taken to restore the Route 14 bus service to proper functionality.
+
+Yours sincerely,
+
+Brian G Ward
+
+[https://www.transportforireland.ie/email/images/footer_r1_c1.png]<https://www.transportforireland.ie/available-apps/>
+[EMail Signature TFI Apps]<https://www.transportforireland.ie/available-apps/>
+[TFI website]<https://www.transportforireland.ie/>
+
+
+________________________________
+
+T? eolas sa teachtaireacht leictreonach seo a d'fh?adfadh bheith pr?obh?ideach n? faoi r?n agus b'fh?idir go mbeadh ?bhar r?nda n? pribhl?ideach ann. Is le h-aghaidh an duine/na ndaoine n? le h-aghaidh an aon?in at? ainmnithe thuas agus le haghaidh an duine/na ndaoine sin amh?in at? an t-eolas. T? cosc ar rochtain don teachtaireacht leictreonach seo do aon duine eile. Murab ionann tusa agus an t? a bhfuil an teachtaireacht ceaptha d? b?odh a fhios agat nach gceada?tear nochtadh, c?ipe?il, scaipeadh n? ?s?id an eolais agus/n? an chomhaid seo agus b'fh?idir d'fh?adfadh bheith m?dhleathach.
+
+The information in this email is confidential and may be legally privileged. It is intended solely for the addressee. Access to this email by anyone else is unauthorised. If you are not the intended recipient, any disclosure, copying, distribution or any action taken or omitted to be taken in reliance on it is prohibited and may be unlawful. The NTA processes personal data provided to it in accordance with its privacy notice, available at https://www.nationaltransport.ie/privacy-statement/
+
+---
+
