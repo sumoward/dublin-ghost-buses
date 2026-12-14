@@ -1,0 +1,14 @@
+Description (GitHub repo "About", max 350 chars):
+Dublin Bus ghost buses: public FOI archive on Route 14 — 6,656 ghost-bus complaints, 6.49% of km cancelled in 2025 vs a 2% cap, 11 RTPI audits, runtime creep. Searchable, cloneable, citable.
+
+Topics:
+dublin-bus
+nta
+foi
+open-data
+ireland
+transport
+ghost-buses
+rtpi
+
+Website: https://sumoward.github.io/

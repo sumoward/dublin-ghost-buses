@@ -7,6 +7,25 @@ Transport Authority (NTA), TD representations, and published performance data.
 
 **Clone it, search it, check the figures yourself.** That is the point of this repo.
 
+## Summary
+
+In the year to February 2026 the NTA's own contact centre logged **6,656 "Ghost
+Bus/No show bus" complaints** — after the NTA had refused an FOI request saying
+"ghost bus" is not a term it uses. In 2025 Route 14 cancelled **75,985 km, 6.49% of
+its scheduled kilometres**, against a contractual cap of 2.0%; a third of
+cancellations were written off as "non-deductible", so public reports show only
+4.32%. The route breached its lost-km cap in **30 of 33 periods** (2023–2025) and
+its Excess Wait Time target in **27 of 29**. Meanwhile AM-peak timetables across
+Dublin's high-frequency network were padded by **+2% to +16%** ("runtime creep")
+while actual journeys still slowed, and the NTA holds zero records assessing the
+impact on passengers. This archive publishes the evidence — decision letters,
+performance workbooks, 11 quarterly RTPI audits, the TD survey and the full
+correspondence trail — so anyone can verify the campaign's findings. Detailed
+wiki: [wiki/Home.md](wiki/Home.md), [Key Findings](wiki/Key-Findings.md),
+[Timeline](wiki/Timeline.md), [FOI Requests](wiki/FOI-Requests.md),
+[Data Guide](wiki/Data-Guide.md), [Glossary](wiki/Glossary.md),
+[FAQ](wiki/FAQ.md), [AI and This Archive](wiki/AI-and-This-Archive.md).
+
 ## Headline findings (campaign findings from the FOI data)
 
 These are the campaign's findings as documented in the
