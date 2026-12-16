@@ -1,0 +1,100 @@
+{
+  "archive": "Dublin Ghost Buses — NTA / Dublin Bus Route 14 FOI Archive",
+  "maintainer": "Brian Ward",
+  "repo": "https://github.com/sumoward/dublin-ghost-buses",
+  "licence": "CC BY 4.0 unless stated",
+  "as_of": "2026-12-16",
+  "note": "Derived summaries; verify against source_files primary records. Campaign findings labelled as such.",
+  "events": [
+    {
+      "date": "2025-03-01",
+      "end_date": "2026-02-23",
+      "event": "TFI Contact Centre logs 6,656 Ghost Bus/No show bus cases",
+      "source": "FOI 2026-0076 Record 044"
+    },
+    {
+      "date": "2026-01-21",
+      "end_date": null,
+      "event": "FOI 2026-0030 and 2026-0042 submitted",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-02-04",
+      "end_date": null,
+      "event": "FOI 2026-0042 refused s.15(1)(a): ghost bus not NTA term",
+      "source": "wiki/FOI-Requests.md"
+    },
+    {
+      "date": "2026-02-19",
+      "end_date": null,
+      "event": "FOI 2026-0030 part-granted P1-P9 2025; Q4/P1 2026 withheld s.30(1)(a)",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-02-23",
+      "end_date": null,
+      "event": "FOI 2026-0060 and 2026-0061 submitted; OIC payment-barrier complaint",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-02-25",
+      "end_date": null,
+      "event": "NTA accepts EFT for internal-review fees",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-03-12",
+      "end_date": null,
+      "event": "FOI 2026-0030 review releases Q4 2025 lost km",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-03-13",
+      "end_date": null,
+      "event": "FOI 2026-0061 decided; s.30(1)(a) logs released",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-03-26",
+      "end_date": null,
+      "event": "FOI 2026-0076 created",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-04-17",
+      "end_date": null,
+      "event": "FOI 2026-0076 part-granted, 51-record bundle",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-04-21",
+      "end_date": null,
+      "event": "FOI 2026-0042 review upholds refusal",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-04-23",
+      "end_date": null,
+      "event": "FOI 2026-0060 part-granted, 11 RTPI audits, Q2 2024 omitted",
+      "source": "wiki/Timeline.md"
+    },
+    {
+      "date": "2026-09-17",
+      "end_date": null,
+      "event": "Left Waiting Dublin Rathdown survey, 852 respondents",
+      "source": "04_TD_Survey_and_Original_Google_Docs/"
+    },
+    {
+      "date": "2026-12-08",
+      "end_date": null,
+      "event": "Master dossier / evidence packs compiled; archive published Dec 2026",
+      "source": "README.md"
+    },
+    {
+      "date": "2027-04-17",
+      "end_date": null,
+      "event": "DEADLINE: FOI 2026-0076 bundle access expires",
+      "source": "wiki/FOI-Requests.md"
+    }
+  ]
+}

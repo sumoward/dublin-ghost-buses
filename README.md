@@ -44,6 +44,11 @@ verify them against the raw data in this repo before citing.
   in the AM peak between Feb 2023 and Feb 2025, while actual journeys still slowed.
 - 11 quarterly RTPI accuracy audits (Q1 2023–Q4 2025) are included in full.
 
+
+## Ask an AI
+
+Point any AI assistant at [`llms.txt`](llms.txt) or https://sumoward.github.io/dublin-ghost-buses/llms.txt — structured data in [`data/`](data/) (JSON/CSV: cases, timeline, complaints, findings), citation rules in [`AI-QUERY.md`](AI-QUERY.md) and [`AGENTS.md`](AGENTS.md). Data landing page: https://sumoward.github.io/dublin-ghost-buses/data.html
+
 ## Quick start
 
 - **Journalists / TDs:** read the dossier executive summary, then

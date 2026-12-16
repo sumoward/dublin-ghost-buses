@@ -1,0 +1,83 @@
+{
+  "archive": "Dublin Ghost Buses \u2014 NTA / Dublin Bus Route 14 FOI Archive",
+  "maintainer": "Brian Ward",
+  "repo": "https://github.com/sumoward/dublin-ghost-buses",
+  "licence": "CC BY 4.0 unless stated",
+  "as_of": "2026-12-16",
+  "note": "Derived summaries; verify against source_files primary records. Campaign findings labelled as such.",
+  "cases": [
+    {
+      "ref": "2026-0030",
+      "submitted": "2026-01-21",
+      "subject": "Route 14 lost km & EWT, peak bands",
+      "outcome": "Part-granted; internal review released more",
+      "decision_date": "2026-02-19",
+      "internal_review_date": "2026-03-12",
+      "released": "P1-P9 2025 lost km/EWT; Q4 2025 lost km P10-P13 on review",
+      "withheld": "Q4 2025 EWT, P1 2026 (s.30(1)(a)); time-band data refused",
+      "source_files": [
+        "01_FOI_Decisions_and_Schedules/FOI 2026-0030 - Internal Review.pdf",
+        "02_NTA_Performance_and_Runtime_Data/Record 1 - Route 14 Lost KMs P1-13 2025.xlsx"
+      ],
+      "oic_status_2026_12_14": "OIC: fresh FOI request needed"
+    },
+    {
+      "ref": "2026-0042",
+      "submitted": "2026-01-21",
+      "subject": "TFI Live ghost-bus defects & accuracy",
+      "outcome": "Refused s.15(1)(a); refusal upheld on review",
+      "decision_date": "2026-02-04",
+      "internal_review_date": "2026-04-21",
+      "released": "None under FOI; defect/RTPI records offered outside FOI",
+      "withheld": "All requested records",
+      "source_files": [
+        "01_FOI_Decisions_and_Schedules/FOI 2026-0042 Internal Review Decision.pdf"
+      ],
+      "oic_status_2026_12_14": "OIC: fresh FOI request needed"
+    },
+    {
+      "ref": "2026-0060",
+      "submitted": "2026-02-23",
+      "subject": "RTPI audits, runtime creep, deductions",
+      "outcome": "Part-granted (11 audit workbooks)",
+      "decision_date": "2026-04-23",
+      "internal_review_date": null,
+      "released": "11 quarterly Tracsis RTPI audits Q1 2023-Q4 2025; running-times export; performance reports",
+      "withheld": "Q2 2024 audit omitted; zero records TFI Live usage/runtime-creep assessment; early departures s.15(1)(a), deduction logs s.36(1)(b)",
+      "source_files": [
+        "01_FOI_Decisions_and_Schedules/FOI 2026-0060 Decision Letter.pdf",
+        "03_NTA_Quarterly_RTPI_Audits_2023-2025/"
+      ],
+      "oic_status_2026_12_14": "OIC: late internal review to be accepted by NTA, or restart"
+    },
+    {
+      "ref": "2026-0061",
+      "submitted": "2026-02-23",
+      "subject": "s.30(1)(a) usage; EFT payment planning",
+      "outcome": "Part-granted",
+      "decision_date": "2026-03-13",
+      "internal_review_date": null,
+      "released": "2024/2025 s.30(1)(a) logs: 5 uses/598 requests 2023-2025 (0.84%)",
+      "withheld": "EFT planning records s.15(1)(a)",
+      "source_files": [
+        "01_FOI_Decisions_and_Schedules/FOI Request Decision Letter 2026-0061.docx"
+      ],
+      "oic_status_2026_12_14": "OIC: late internal review to be accepted by NTA, or restart"
+    },
+    {
+      "ref": "2026-0076",
+      "submitted": "2026-03-26",
+      "subject": "Broad TFI Live/AVL/compliance/complaints",
+      "outcome": "Part-granted, 51 records (bundle not yet in repo; access expires 2027-04-17)",
+      "decision_date": "2026-04-17",
+      "internal_review_date": null,
+      "released": "Per schedule: 12 RTPI workbooks incl Q2 2024 Record 006; compliance log Record 042; 6,656 ghost-bus cases Record 044; change requests/specs",
+      "withheld": "AVL failure records s.15(1)(a); operator-compliance communications",
+      "source_files": [
+        "01_FOI_Decisions_and_Schedules/Decision Letter FOI 2026-0076.pdf",
+        "01_FOI_Decisions_and_Schedules/Schedule of Records - FOI 2026-0076.pdf"
+      ],
+      "oic_status_2026_12_14": "OIC: late internal review to be accepted by NTA, or restart"
+    }
+  ]
+}

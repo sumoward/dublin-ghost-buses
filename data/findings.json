@@ -1,0 +1,56 @@
+{
+  "archive": "Dublin Ghost Buses — NTA / Dublin Bus Route 14 FOI Archive",
+  "maintainer": "Brian Ward",
+  "repo": "https://github.com/sumoward/dublin-ghost-buses",
+  "licence": "CC BY 4.0 unless stated",
+  "as_of": "2026-12-16",
+  "note": "Derived summaries; verify against source_files primary records. Campaign findings labelled as such.",
+  "findings": [
+    {
+      "id": "complaints-6656",
+      "claim": "6,656 Ghost Bus/No show bus complaints 1 Mar 2025-23 Feb 2026",
+      "type": "NTA record via schedule",
+      "foi_ref": "2026-0076 Record 044",
+      "source_files": [
+        "01_FOI_Decisions_and_Schedules/Schedule of Records - FOI 2026-0076.pdf"
+      ]
+    },
+    {
+      "id": "lost-km-2025",
+      "claim": "Route 14 cancelled 75,985.20 km in 2025 = 6.49% actual vs 2.0% cap; deductible published 4.32%; 25,435.71 km non-deductible",
+      "type": "campaign finding from NTA workbook",
+      "foi_ref": "2026-0030 Record 1",
+      "source_files": [
+        "02_NTA_Performance_and_Runtime_Data/Record 1 - Route 14 Lost KMs P1-13 2025.xlsx"
+      ]
+    },
+    {
+      "id": "breaches",
+      "claim": "Lost-km cap breached 30/33 periods P7 2023-P13 2025; EWT target missed 27/29",
+      "type": "campaign finding",
+      "foi_ref": "2026-0030",
+      "source_files": [
+        "02_NTA_Performance_and_Runtime_Data/Record 2 - Route 14 EWT P1-9 2025.xlsx"
+      ]
+    },
+    {
+      "id": "runtime-creep",
+      "claim": "AM-peak timetables padded +2% to +16% Feb 2023-Feb 2025, journeys still slower; zero NTA records assessing passenger impact",
+      "type": "campaign finding / FOI admission",
+      "foi_ref": "2026-0060",
+      "source_files": [
+        "02_NTA_Performance_and_Runtime_Data/Running Times Export - Dublin Bus high frequency routes February - 2023-2025.xlsx"
+      ]
+    },
+    {
+      "id": "rtpi-audits",
+      "claim": "11 audits, 14,459 observations: 14,031 Correct, 83 Incorrect, 297 Ghost, 48 No Show; Q2 2024 omitted",
+      "type": "campaign finding from audit workbooks",
+      "foi_ref": "2026-0060",
+      "source_files": [
+        "03_NTA_Quarterly_RTPI_Audits_2023-2025/",
+        "03_RTPI_Audit_Summary_2023-2025/NTA_RTPI_11_Quarter_Audit_Analysis_2023-2025.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "archive": "Dublin Ghost Buses — NTA / Dublin Bus Route 14 FOI Archive",
+  "maintainer": "Brian Ward",
+  "repo": "https://github.com/sumoward/dublin-ghost-buses",
+  "licence": "CC BY 4.0 unless stated",
+  "as_of": "2026-12-16",
+  "note": "Derived summaries; verify against source_files primary records. Campaign findings labelled as such.",
+  "complaints": [
+    {
+      "metric": "Ghost Bus/No show bus Contact Centre cases",
+      "value": 6656,
+      "period_start": "2025-03-01",
+      "period_end": "2026-02-23",
+      "source": "FOI 2026-0076 Record 044 (schedule; bundle not yet in repo)"
+    },
+    {
+      "metric": "Left Waiting survey respondents",
+      "value": 852,
+      "period_start": "2026-09-17",
+      "period_end": null,
+      "source": "Shay Brennan TD survey, 04_ folder"
+    },
+    {
+      "metric": "Survey respondents reporting ghost buses (%)",
+      "value": 29,
+      "period_start": "2026-09-17",
+      "period_end": null,
+      "source": "Left Waiting survey (251 people)"
+    },
+    {
+      "metric": "Route 14 mentions in survey",
+      "value": 153,
+      "period_start": "2026-09-17",
+      "period_end": null,
+      "source": "Left Waiting survey; 48% reported ghost buses"
+    }
+  ]
+}

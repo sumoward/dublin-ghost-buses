@@ -1,0 +1,32 @@
+# Dublin Ghost Buses — NTA / Dublin Bus Route 14 FOI Archive
+
+> Public, searchable FOI archive on Dublin Bus Route 14 "ghost buses" (buses that count down on real-time displays then vanish), collated by Brian Ward from five FOI requests to Ireland's National Transport Authority (NTA), TD representations and published performance data. Clone it, search it, check the figures yourself.
+
+Headline (campaign findings, verify against raw data before citing): 6,656 "Ghost Bus/No show bus" complaints logged 1 Mar 2025–23 Feb 2026 (FOI 2026-0076 Record 044); Route 14 cancelled 75,985 km in 2025 = 6.49% of scheduled km vs 2.0% contractual cap; cap breached 30 of 33 periods, Excess Wait Time target missed 27 of 29; AM-peak timetables padded +2% to +16% Feb 2023–Feb 2025 while journeys slowed.
+
+## For AI agents — read first
+- [AI-QUERY.md](https://github.com/sumoward/dublin-ghost-buses/blob/main/AI-QUERY.md): how to query, citation rules, what is NOT in the repo
+- [AGENTS.md](https://github.com/sumoward/dublin-ghost-buses/blob/main/AGENTS.md): agent instructions / guardrails
+
+## Machine-readable data (static JSON/CSV, GitHub Pages)
+- [data/index.json](https://sumoward.github.io/dublin-ghost-buses/data/index.json): catalogue of datasets
+- [data/cases.json](https://sumoward.github.io/dublin-ghost-buses/data/cases.json): five FOI cases
+- [data/timeline.json](https://sumoward.github.io/dublin-ghost-buses/data/timeline.json): dated events
+- [data/complaints.json](https://sumoward.github.io/dublin-ghost-buses/data/complaints.json): complaint headline aggregates
+- [data/findings.json](https://sumoward.github.io/dublin-ghost-buses/data/findings.json): headline findings with sources
+- Raw fallback: https://raw.githubusercontent.com/sumoward/dublin-ghost-buses/main/data/cases.json (same pattern for other files)
+
+## Human docs
+- [README](https://github.com/sumoward/dublin-ghost-buses/blob/main/README.md)
+- [Key Findings](https://github.com/sumoward/dublin-ghost-buses/blob/main/wiki/Key-Findings.md)
+- [Timeline](https://github.com/sumoward/dublin-ghost-buses/blob/main/wiki/Timeline.md)
+- [FOI Requests](https://github.com/sumoward/dublin-ghost-buses/blob/main/wiki/FOI-Requests.md)
+- [Data Guide](https://github.com/sumoward/dublin-ghost-buses/blob/main/wiki/Data-Guide.md)
+- [FAQ](https://github.com/sumoward/dublin-ghost-buses/blob/main/wiki/FAQ.md)
+- [Glossary](https://github.com/sumoward/dublin-ghost-buses/blob/main/wiki/Glossary.md)
+- [MANIFEST](https://github.com/sumoward/dublin-ghost-buses/blob/main/MANIFEST.md): full file list, sizes, SHA-256
+
+## Optional
+- [llms-full.txt](https://sumoward.github.io/dublin-ghost-buses/llms-full.txt): concatenated key markdown for one-shot context loading
+
+Licence: CC BY 4.0 unless a file states otherwise. Cite: Brian Ward, Dublin Ghost Buses — NTA / Dublin Bus Route 14 FOI Archive, github.com/sumoward/dublin-ghost-buses, plus FOI reference for the specific record.

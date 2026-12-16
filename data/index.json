@@ -1,0 +1,36 @@
+{
+  "archive": "Dublin Ghost Buses — NTA / Dublin Bus Route 14 FOI Archive",
+  "maintainer": "Brian Ward",
+  "repo": "https://github.com/sumoward/dublin-ghost-buses",
+  "licence": "CC BY 4.0 unless stated",
+  "as_of": "2026-12-16",
+  "note": "Derived summaries; verify against source_files primary records. Campaign findings labelled as such.",
+  "datasets": [
+    {
+      "name": "cases",
+      "json": "data/cases.json",
+      "csv": "data/cases.csv",
+      "records": 5
+    },
+    {
+      "name": "timeline",
+      "json": "data/timeline.json",
+      "csv": "data/timeline.csv",
+      "records": 15
+    },
+    {
+      "name": "complaints",
+      "json": "data/complaints.json",
+      "csv": "data/complaints.csv",
+      "records": 4
+    },
+    {
+      "name": "findings",
+      "json": "data/findings.json",
+      "csv": null,
+      "records": 5
+    }
+  ],
+  "pages_base": "https://sumoward.github.io/dublin-ghost-buses/",
+  "raw_base": "https://raw.githubusercontent.com/sumoward/dublin-ghost-buses/main/"
+}
