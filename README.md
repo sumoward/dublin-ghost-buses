@@ -49,6 +49,28 @@ verify them against the raw data in this repo before citing.
 
 Point any AI assistant at [`llms.txt`](llms.txt) or https://sumoward.github.io/dublin-ghost-buses/llms.txt — structured data in [`data/`](data/) (JSON/CSV: cases, timeline, complaints, findings), citation rules in [`AI-QUERY.md`](AI-QUERY.md) and [`AGENTS.md`](AGENTS.md). Data landing page: https://sumoward.github.io/dublin-ghost-buses/data.html
 
+## Route comparison graphics (21 December 2026)
+
+All-route charts comparing Dublin Bus routes, built from the FOI data in this
+archive: [docs/route-graphics-2026-12-21/](docs/route-graphics-2026-12-21/README.md)
+(15 charts as SVG, underlying CSVs, methodology and rebuild scripts).
+
+- Worst sampled RTPI Ghost+No Show rate (routes with n≥100): **Route 145, 12.7%**
+  (35/275); network 2.45%; Route 14 1.55% (10/646, rank 29/42) — street audits
+  flatter Route 14 versus its lost-km record.
+- 25 routes failed punctuality in every assessed period; Routes 27, 145 and 15
+  failed the lost-km standard in 100% of periods; Route 14 failed lost km in
+  23/26 periods (mean 4.18%, 6th worst) and EWT in 24/26.
+
+Caveats: RTPI figures are sampled stops only (20–24 stops/quarter, 11 quarters,
+Q2 2024 missing), not a census of cancellations; only 42 of 112 audited routes
+have n≥100 and are rankable — sample sizes and min-n flags are in the CSVs.
+Ghost = bus arrived but never appeared on RTPI; No Show = appeared then vanished.
+
+![Worst RTPI ghost/no-show routes](docs/route-graphics-2026-12-21/09_rtpi_ghost_noshow_worst20_routes.svg)
+
+![Lost-km failures by route](docs/route-graphics-2026-12-21/13_lost_km_failure_worst20_routes.svg)
+
 ## Quick start
 
 - **Journalists / TDs:** read the dossier executive summary, then

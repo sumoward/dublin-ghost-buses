@@ -1,0 +1,12 @@
+quarter,file,raw_n,raw_correct,raw_incorrect,raw_ghost,raw_no_show,summary_n,summary_correct,summary_incorrect,summary_ghost,summary_no_show
+2023 Q1,3743-IRE RTPI Dublin Bus Data Q1 2023 final.xlsx,1320,1253,25,33,9,1320,1253,25,33,9
+2023 Q2,3788-IRE RTPI Dublin Bus Data Q2 2023 final.xlsx,1175,1141,9,18,7,1175,1141,9,18,7
+2023 Q3,3798-IRE RTPI Dublin Bus Data Q3 2023 final.xlsx,1335,1311,7,15,2,1335,1311,7,15,2
+2023 Q4,3817-IRE RTPI Dublin Bus Data Q4 2023 final.xlsx,1344,1281,9,42,12,1343,1282,9,41,11
+2024 Q1,3843-IRE RTPI Dublin Bus Data Q1 2024 - Final.xlsx,1342,1271,10,51,10,1342,1272,10,50,10
+2024 Q3,3845-IRE RTPI Dublin Bus Data Q3 2024 Final.xlsx,1376,1343,5,24,4,1376,1343,5,24,4
+2024 Q4,3846-IRE RTPI Dublin Bus Data Q4 2024 - Final.xlsx,1077,1059,0,17,1,1077,1059,0,17,1
+2025 Q1,3923-IRE RTPI Quarterly Dublin Bus Data Q1 2025 Final.xlsx,1111,1084,4,22,1,1111,1087,4,19,1
+2025 Q2,3924-IRE RTPI Quarterly Dublin Bus Data Q2 2025 Final.xlsx,1039,1015,3,19,2,1039,1016,3,18,2
+2025 Q3,3922-IRE RTPI Quarterly Dublin Bus Data Q3 2025 Final.xlsx,1585,1544,11,29,1,1585,1544,11,29,1
+2025 Q4,3964-IRE RTPI Quarterly Dublin Bus Data Q4 2025 Final.xlsx,1758,1723,0,35,0,1756,1723,0,33,0
