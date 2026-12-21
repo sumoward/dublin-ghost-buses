@@ -1,4 +1,10 @@
 # Dublin Bus routes compared — graphics pack
+
+<style>
+figure.chart{margin:1.5em 0;padding:0}
+figure.chart img{display:block;width:100%;max-width:100%;height:auto}
+figure.chart figcaption{font-size:.9em;color:#555;margin-top:.35em}
+</style>
 21 December 2026. FT style (salmon/ink/claret/teal, serif). Route 14 in claret throughout.
 
 ## Headline rankings
@@ -20,14 +26,30 @@
 7. `07_route14_longitudinal_breaches.svg` — 2023–2025, EWT P10–13 2025 withheld.
 8. `08_punctuality_74_116.svg` — 74 failed 19/19, 116 failed 18/26.
 
-![Timetable creep](01_timetable_creep_by_route.svg)
-![Actual slowdown](02_actual_slowdown_by_route.svg)
-![Actual vs planned](03_actual_vs_planned_2025.svg)
-![RTPI ghost rate](04_rtpi_ghost_rate_network_vs_route14.svg)
-![RTPI outcomes](05_rtpi_outcomes_pooled.svg)
-![Route 14 lost km](06_route14_actual_vs_deductible_2025.svg)
-![Route 14 longitudinal](07_route14_longitudinal_breaches.svg)
-![Punctuality 74 116](08_punctuality_74_116.svg)
+
+<figure class="chart"><img width="100%" src="01_timetable_creep_by_route.svg" alt="Timetable creep" loading="lazy" decoding="async"><figcaption>Timetable creep — <a href="01_timetable_creep_by_route.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="02_actual_slowdown_by_route.svg" alt="Actual slowdown" loading="lazy" decoding="async"><figcaption>Actual slowdown — <a href="02_actual_slowdown_by_route.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="03_actual_vs_planned_2025.svg" alt="Actual vs planned" loading="lazy" decoding="async"><figcaption>Actual vs planned — <a href="03_actual_vs_planned_2025.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="04_rtpi_ghost_rate_network_vs_route14.svg" alt="RTPI ghost rate" loading="lazy" decoding="async"><figcaption>RTPI ghost rate — <a href="04_rtpi_ghost_rate_network_vs_route14.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="05_rtpi_outcomes_pooled.svg" alt="RTPI outcomes" loading="lazy" decoding="async"><figcaption>RTPI outcomes — <a href="05_rtpi_outcomes_pooled.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="06_route14_actual_vs_deductible_2025.svg" alt="Route 14 lost km" loading="lazy" decoding="async"><figcaption>Route 14 lost km — <a href="06_route14_actual_vs_deductible_2025.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="07_route14_longitudinal_breaches.svg" alt="Route 14 longitudinal" loading="lazy" decoding="async"><figcaption>Route 14 longitudinal — <a href="07_route14_longitudinal_breaches.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="08_punctuality_74_116.svg" alt="Punctuality 74 116" loading="lazy" decoding="async"><figcaption>Punctuality 74 116 — <a href="08_punctuality_74_116.svg">open full size</a></figcaption></figure>
+
 
 ## Methodology & caveats
 - Running times AM peak 07:00–09:30, Feb 2023 vs Feb 2025 (FOI 2026-0060); Route 14 by direction; E1 no baseline.
@@ -80,10 +102,45 @@ New CSVs: `rtpi_by_route_pooled_2023-2025.csv` (with min-n flags + rank), `rtpi_
 - 6,656 ghost/no-show complaints still not route-split in material held.
 
 
-![Chart 09](09_rtpi_ghost_noshow_worst20_routes.svg)
-![Chart 10](10_rtpi_ghost_noshow_best15_routes.svg)
-![Chart 11](11_rtpi_all_routes_n_vs_ghost_rate.svg)
-![Chart 12](12_punctuality_failure_worst20_routes.svg)
-![Chart 13](13_lost_km_failure_worst20_routes.svg)
-![Chart 14](14_ewt_failure_high_frequency_routes.svg)
-![Chart 15](15_rtpi_ghost_rate_by_year_network_vs_14.svg)
+
+<figure class="chart"><img width="100%" src="09_rtpi_ghost_noshow_worst20_routes.svg" alt="Chart 09" loading="lazy" decoding="async"><figcaption>Chart 09 — <a href="09_rtpi_ghost_noshow_worst20_routes.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="10_rtpi_ghost_noshow_best15_routes.svg" alt="Chart 10" loading="lazy" decoding="async"><figcaption>Chart 10 — <a href="10_rtpi_ghost_noshow_best15_routes.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="11_rtpi_all_routes_n_vs_ghost_rate.svg" alt="Chart 11" loading="lazy" decoding="async"><figcaption>Chart 11 — <a href="11_rtpi_all_routes_n_vs_ghost_rate.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="12_punctuality_failure_worst20_routes.svg" alt="Chart 12" loading="lazy" decoding="async"><figcaption>Chart 12 — <a href="12_punctuality_failure_worst20_routes.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="13_lost_km_failure_worst20_routes.svg" alt="Chart 13" loading="lazy" decoding="async"><figcaption>Chart 13 — <a href="13_lost_km_failure_worst20_routes.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="14_ewt_failure_high_frequency_routes.svg" alt="Chart 14" loading="lazy" decoding="async"><figcaption>Chart 14 — <a href="14_ewt_failure_high_frequency_routes.svg">open full size</a></figcaption></figure>
+
+
+<figure class="chart"><img width="100%" src="15_rtpi_ghost_rate_by_year_network_vs_14.svg" alt="Chart 15" loading="lazy" decoding="async"><figcaption>Chart 15 — <a href="15_rtpi_ghost_rate_by_year_network_vs_14.svg">open full size</a></figcaption></figure>
+
+
+
+## Weather, date patterns and winter (charts 16–23)
+
+Sampled RTPI audits only (115 audit dates, no May/Sep/Nov/Dec, no weekends). Weather is Open-Meteo ERA5 reanalysis, not station observations. Rain shows no positive signal; gusts are a hint only; afternoons run roughly double mornings. See `weather-correlation-note.md`, `date-patterns-note.md` and `winter-weather-note.md` in this folder for full caveats — no causal claim is made.
+
+<figure class="chart"><img width="100%" src="16_rtpi_daily_ghost_vs_weather.svg" alt="Chart 16: daily ghost rate vs weather" loading="lazy" decoding="async"><figcaption>Chart 16: daily ghost rate vs weather — <a href="16_rtpi_daily_ghost_vs_weather.svg">open full size</a></figcaption></figure>
+
+<figure class="chart"><img width="100%" src="17_rtpi_ghost_rate_weather_bins.svg" alt="Chart 17: ghost rate by weather bins" loading="lazy" decoding="async"><figcaption>Chart 17: ghost rate by weather bins — <a href="17_rtpi_ghost_rate_weather_bins.svg">open full size</a></figcaption></figure>
+
+<figure class="chart"><img width="100%" src="18_rtpi_ghost_by_weekday_month_hour.svg" alt="Chart 18: ghost rate by weekday, month and hour" loading="lazy" decoding="async"><figcaption>Chart 18: ghost rate by weekday, month and hour — <a href="18_rtpi_ghost_by_weekday_month_hour.svg">open full size</a></figcaption></figure>
+
+<figure class="chart"><img width="100%" src="19_rtpi_daily_ghost_timeline.svg" alt="Chart 19: daily ghost timeline" loading="lazy" decoding="async"><figcaption>Chart 19: daily ghost timeline — <a href="19_rtpi_daily_ghost_timeline.svg">open full size</a></figcaption></figure>
+
+<figure class="chart"><img width="100%" src="20_rtpi_audit_calendar.svg" alt="Chart 20: audit calendar" loading="lazy" decoding="async"><figcaption>Chart 20: audit calendar — <a href="20_rtpi_audit_calendar.svg">open full size</a></figcaption></figure>
+
+<figure class="chart"><img width="100%" src="21_rtpi_winter_season_yearmonth.svg" alt="Chart 21: winter season by year-month" loading="lazy" decoding="async"><figcaption>Chart 21: winter season by year-month — <a href="21_rtpi_winter_season_yearmonth.svg">open full size</a></figcaption></figure>
+
+<figure class="chart"><img width="100%" src="22_rtpi_winter_weather_bins.svg" alt="Chart 22: winter weather bins" loading="lazy" decoding="async"><figcaption>Chart 22: winter weather bins — <a href="22_rtpi_winter_weather_bins.svg">open full size</a></figcaption></figure>
+
+<figure class="chart"><img width="100%" src="23_rtpi_winter_daily_vs_cold_gust.svg" alt="Chart 23: winter daily ghost rate vs cold and gusts" loading="lazy" decoding="async"><figcaption>Chart 23: winter daily ghost rate vs cold and gusts — <a href="23_rtpi_winter_daily_vs_cold_gust.svg">open full size</a></figcaption></figure>
