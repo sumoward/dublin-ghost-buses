@@ -145,7 +145,7 @@ FOI reference for the specific record.
 ## Corrections and contact
 
 Found an error, or are you named in a document and want a correction? Open an issue
-or email brian.g.ward@gmail.com. See [CONTRIBUTING.md](CONTRIBUTING.md).
+or email [REDACTED_EMAIL]. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Wiki
 

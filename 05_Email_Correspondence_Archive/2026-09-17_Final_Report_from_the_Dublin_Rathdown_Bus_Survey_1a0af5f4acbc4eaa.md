@@ -65,8 +65,8 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 2 (ID: 1a0b5805b3c64756)
 - **Date:** Fri, 18 Sep 2026 18:11:21 +0100
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image001.jpg [image/jpeg, 188419B], Left Waiting Dublin - Rathdown Bus Survey - Shay Brennan TD (002).pdf [application/pdf, 1414134B]
 
@@ -218,14 +218,14 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/
 
 ## Message 3 (ID: 1a0b59d71e01fcd8)
 - **Date:** Fri, 18 Sep 2026 18:42:53 +0100
-- **From:** Denise Peppard <[REDACTED]>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** [Local Resident A] <[REDACTED]>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** Re: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image001.jpg [image/jpeg, 188419B]
 
 That actually sounds good
 
-On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
+On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]> wrote:
 
 >
 >
@@ -379,8 +379,8 @@ On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
 
 ## Message 4 (ID: 1a1e87af78cc2ac3)
 - **Date:** Tue, 17 Nov 2026 07:48:54 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>, Ruth Brennan <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>, [Local Resident B] <[REDACTED]>
 - **Subject:** Re: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** image001.jpg [image/jpeg, 188419B], 1000057668.jpg [image/jpeg, 271658B], image001.jpg [image/jpeg, 188419B]
 
@@ -403,11 +403,11 @@ Brian
 
 Brian G Ward
 
-On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
+On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]> wrote:
 
 > That actually sounds good
 >
-> On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
+> On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]> wrote:
 >
 >>
 >>
@@ -562,8 +562,8 @@ On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
 
 ## Message 5 (ID: 1a1e906cc5d9cc66)
 - **Date:** Tue, 17 Nov 2026 10:21:01 +0000
-- **From:** Ruth Brennan <[REDACTED]>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** [Local Resident B] <[REDACTED]>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** Re: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** 1000057668.jpg [image/jpeg, 271658B], image001.jpg [image/jpeg, 188419B]
 
@@ -577,7 +577,7 @@ be available to us to have this addressed.
 
 Kind regards,
 
-Ruth Brennan
+[Local Resident B]
 
 
 Principal
@@ -592,7 +592,7 @@ Phone: (01) 296 3017
 
 
 
-On Tue, 17 Nov 2026 at 07:49, Brian Ward <brian.g.ward@gmail.com> wrote:
+On Tue, 17 Nov 2026 at 07:49, Brian Ward <[REDACTED_EMAIL]> wrote:
 
 > Shea,
 >
@@ -613,11 +613,11 @@ On Tue, 17 Nov 2026 at 07:49, Brian Ward <brian.g.ward@gmail.com> wrote:
 >
 > Brian G Ward
 >
-> On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
+> On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]> wrote:
 >
 >> That actually sounds good
 >>
->> On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
+>> On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]> wrote:
 >>
 >>>
 >>>
@@ -772,8 +772,8 @@ On Tue, 17 Nov 2026 at 07:49, Brian Ward <brian.g.ward@gmail.com> wrote:
 
 ## Message 6 (ID: 1a1ea17b19073968)
 - **Date:** Tue, 17 Nov 2026 15:19:42 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Ruth Brennan <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident B] <[REDACTED]>
 - **Subject:** Re: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** 1000057668.jpg [image/jpeg, 271658B], image001.jpg [image/jpeg, 188419B]
 
@@ -781,7 +781,7 @@ Please feel free to share as you see fit.
 
 Brian G Ward
 
-On Tue 17 Nov 2026, 10:21 Ruth Brennan, <[REDACTED]> wrote:
+On Tue 17 Nov 2026, 10:21 [Local Resident B], <[REDACTED]> wrote:
 
 > Hi Brian
 >  I have emailed the Transport Authority about this, as it is deeply
@@ -793,7 +793,7 @@ On Tue 17 Nov 2026, 10:21 Ruth Brennan, <[REDACTED]> wrote:
 >
 > Kind regards,
 >
-> Ruth Brennan
+> [Local Resident B]
 >
 >
 > Principal
@@ -808,7 +808,7 @@ On Tue 17 Nov 2026, 10:21 Ruth Brennan, <[REDACTED]> wrote:
 >
 >
 >
-> On Tue, 17 Nov 2026 at 07:49, Brian Ward <brian.g.ward@gmail.com> wrote:
+> On Tue, 17 Nov 2026 at 07:49, Brian Ward <[REDACTED_EMAIL]> wrote:
 >
 >> Shea,
 >>
@@ -829,11 +829,11 @@ On Tue 17 Nov 2026, 10:21 Ruth Brennan, <[REDACTED]> wrote:
 >>
 >> Brian G Ward
 >>
->> On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
+>> On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]> wrote:
 >>
 >>> That actually sounds good
 >>>
->>> On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
+>>> On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]> wrote:
 >>>
 >>>>
 >>>>
@@ -988,9 +988,9 @@ On Tue 17 Nov 2026, 10:21 Ruth Brennan, <[REDACTED]> wrote:
 
 ## Message 7 (ID: 1a1ea191d6f17c8d)
 - **Date:** Tue, 17 Nov 2026 15:21:16 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** Shay.Brennan@oireachtas.ie
-- **Cc:** Denise Peppard <[REDACTED]>, Ruth Brennan <[REDACTED]>
+- **Cc:** [Local Resident A] <[REDACTED]>, [Local Resident B] <[REDACTED]>
 - **Subject:** Fwd: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** 1000057668.jpg [image/jpeg, 271658B], image001.jpg [image/jpeg, 188419B], image001.jpg [image/jpeg, 188419B], image001.jpg [image/jpeg, 188419B]
 
@@ -1001,10 +1001,10 @@ I forgot to add your email below.
 Brian G Ward
 
 ---------- Forwarded message ---------
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Date: Tue 17 Nov 2026, 07:48
 Subject: Re: Final Report from the Dublin Rathdown Bus Survey
-To: Denise Peppard <[REDACTED]>, Ruth Brennan <
+To: [Local Resident A] <[REDACTED]>, [Local Resident B] <
 [REDACTED]>
 
 
@@ -1027,11 +1027,11 @@ Brian
 
 Brian G Ward
 
-On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
+On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]> wrote:
 
 > That actually sounds good
 >
-> On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
+> On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]> wrote:
 >
 >>
 >>
@@ -1187,7 +1187,7 @@ On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
 ## Message 8 (ID: 1a1ea2060dd66537)
 - **Date:** Tue, 17 Nov 2026 15:29:05 +0000
 - **From:** Shay Brennan <Shay.Brennan@oireachtas.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** RE: [External] Fwd: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image002.jpg [image/jpeg, 271658B]
 
@@ -1211,10 +1211,10 @@ As your local TD, Shay may send you relevant information about our constituency 
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Tuesday 17 November 2026 15:21
 To: Shay Brennan <Shay.Brennan@oireachtas.ie>
-Cc: Denise Peppard <[REDACTED]>; Ruth Brennan <[REDACTED]>
+Cc: [Local Resident A] <[REDACTED]>; [Local Resident B] <[REDACTED]>
 Subject: [External] Fwd: Final Report from the Dublin Rathdown Bus Survey
 
 External email. Inspect before opening any links or attachments.
@@ -1226,10 +1226,10 @@ I forgot to add your email below.
 Brian G Ward
 
 ---------- Forwarded message ---------
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Date: Tue 17 Nov 2026, 07:48
 Subject: Re: Final Report from the Dublin Rathdown Bus Survey
-To: Denise Peppard <[REDACTED]<mailto:[REDACTED]>>, Ruth Brennan <[REDACTED]<mailto:[REDACTED]>>
+To: [Local Resident A] <[REDACTED]<mailto:[REDACTED]>>, [Local Resident B] <[REDACTED]<mailto:[REDACTED]>>
 
 Shea,
 
@@ -1249,10 +1249,10 @@ Brian
 
 Brian G Ward
 
-On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]<mailto:[REDACTED]>> wrote:
+On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]<mailto:[REDACTED]>> wrote:
 That actually sounds good
 
-On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>> wrote:
+On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>> wrote:
 
 
 Brian G Ward
@@ -1324,7 +1324,7 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 9 (ID: 1a1eb30ffe19cfb4)
 - **Date:** Tue, 17 Nov 2026 20:26:58 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** Shay Brennan <Shay.Brennan@oireachtas.ie>
 - **Subject:** Re: [External] Fwd: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image002.jpg [image/jpeg, 271658B], image001.jpg [image/jpeg, 188419B], image001.jpg [image/jpeg, 188419B], image002.jpg [image/jpeg, 271658B]
@@ -1380,10 +1380,10 @@ On Tue 17 Nov 2026, 15:29 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 >
 >
 >
-> *From:* Brian Ward <brian.g.ward@gmail.com>
+> *From:* Brian Ward <[REDACTED_EMAIL]>
 > *Sent:* Tuesday 17 November 2026 15:21
 > *To:* Shay Brennan <Shay.Brennan@oireachtas.ie>
-> *Cc:* Denise Peppard <[REDACTED]>; Ruth Brennan <
+> *Cc:* [Local Resident A] <[REDACTED]>; [Local Resident B] <
 > [REDACTED]>
 > *Subject:* [External] Fwd: Final Report from the Dublin Rathdown Bus
 > Survey
@@ -1407,10 +1407,10 @@ On Tue 17 Nov 2026, 15:29 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 >
 >
 > ---------- Forwarded message ---------
-> From: *Brian Ward* <brian.g.ward@gmail.com>
+> From: *Brian Ward* <[REDACTED_EMAIL]>
 > Date: Tue 17 Nov 2026, 07:48
 > Subject: Re: Final Report from the Dublin Rathdown Bus Survey
-> To: Denise Peppard <[REDACTED]>, Ruth Brennan <
+> To: [Local Resident A] <[REDACTED]>, [Local Resident B] <
 > [REDACTED]>
 >
 >
@@ -1450,13 +1450,13 @@ On Tue 17 Nov 2026, 15:29 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 >
 >
 >
-> On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
+> On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]> wrote:
 >
 > That actually sounds good
 >
 >
 >
-> On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
+> On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]> wrote:
 >
 >
 >
@@ -1625,7 +1625,7 @@ On Tue 17 Nov 2026, 15:29 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 ## Message 10 (ID: 1a22c7bf2728a86c)
 - **Date:** Mon, 30 Nov 2026 12:43:57 +0000
 - **From:** Shay Brennan <Shay.Brennan@oireachtas.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** RE: [External] Fwd: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image002.jpg [image/jpeg, 271658B]
 
@@ -1659,7 +1659,7 @@ Dublin Bus, 59 Upper O'Connell Street, Dublin 1.
 Facebook and Instagram @dublinbusnews
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Tuesday 17 November 2026 20:27
 To: Shay Brennan <Shay.Brennan@oireachtas.ie>
 Subject: Re: [External] Fwd: Final Report from the Dublin Rathdown Bus Survey
@@ -1689,10 +1689,10 @@ As your local TD, Shay may send you relevant information about our constituency 
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Sent: Tuesday 17 November 2026 15:21
 To: Shay Brennan <Shay.Brennan@oireachtas.ie<mailto:Shay.Brennan@oireachtas.ie>>
-Cc: Denise Peppard <[REDACTED]<mailto:[REDACTED]>>; Ruth Brennan <[REDACTED]<mailto:[REDACTED]>>
+Cc: [Local Resident A] <[REDACTED]<mailto:[REDACTED]>>; [Local Resident B] <[REDACTED]<mailto:[REDACTED]>>
 Subject: [External] Fwd: Final Report from the Dublin Rathdown Bus Survey
 
 External email. Inspect before opening any links or attachments.
@@ -1704,10 +1704,10 @@ I forgot to add your email below.
 Brian G Ward
 
 ---------- Forwarded message ---------
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Date: Tue 17 Nov 2026, 07:48
 Subject: Re: Final Report from the Dublin Rathdown Bus Survey
-To: Denise Peppard <[REDACTED]<mailto:[REDACTED]>>, Ruth Brennan <[REDACTED]<mailto:[REDACTED]>>
+To: [Local Resident A] <[REDACTED]<mailto:[REDACTED]>>, [Local Resident B] <[REDACTED]<mailto:[REDACTED]>>
 
 Shea,
 
@@ -1727,10 +1727,10 @@ Brian
 
 Brian G Ward
 
-On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]<mailto:[REDACTED]>> wrote:
+On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]<mailto:[REDACTED]>> wrote:
 That actually sounds good
 
-On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>> wrote:
+On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>> wrote:
 
 
 Brian G Ward
@@ -1805,9 +1805,9 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 11 (ID: 1a22cb2bd2f2c9c0)
 - **Date:** Mon, 30 Nov 2026 13:44:00 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** Shay Brennan <Shay.Brennan@oireachtas.ie>
-- **Cc:** Ruth Brennan <[REDACTED]>, Denise Peppard <[REDACTED]>
+- **Cc:** [Local Resident B] <[REDACTED]>, [Local Resident A] <[REDACTED]>
 - **Subject:** Re: [External] Fwd: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image002.jpg [image/jpeg, 271658B], image001.jpg [image/jpeg, 188419B], image002.jpg [image/jpeg, 271658B], image001.jpg [image/jpeg, 188419B]
 
@@ -1893,7 +1893,7 @@ On Mon 30 Nov 2026, 12:44 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 >
 >
 >
-> *From:* Brian Ward <brian.g.ward@gmail.com>
+> *From:* Brian Ward <[REDACTED_EMAIL]>
 > *Sent:* Tuesday 17 November 2026 20:27
 > *To:* Shay Brennan <Shay.Brennan@oireachtas.ie>
 > *Subject:* Re: [External] Fwd: Final Report from the Dublin Rathdown Bus
@@ -1957,10 +1957,10 @@ On Mon 30 Nov 2026, 12:44 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 >
 >
 >
-> *From:* Brian Ward <brian.g.ward@gmail.com>
+> *From:* Brian Ward <[REDACTED_EMAIL]>
 > *Sent:* Tuesday 17 November 2026 15:21
 > *To:* Shay Brennan <Shay.Brennan@oireachtas.ie>
-> *Cc:* Denise Peppard <[REDACTED]>; Ruth Brennan <
+> *Cc:* [Local Resident A] <[REDACTED]>; [Local Resident B] <
 > [REDACTED]>
 > *Subject:* [External] Fwd: Final Report from the Dublin Rathdown Bus
 > Survey
@@ -1984,10 +1984,10 @@ On Mon 30 Nov 2026, 12:44 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 >
 >
 > ---------- Forwarded message ---------
-> From: *Brian Ward* <brian.g.ward@gmail.com>
+> From: *Brian Ward* <[REDACTED_EMAIL]>
 > Date: Tue 17 Nov 2026, 07:48
 > Subject: Re: Final Report from the Dublin Rathdown Bus Survey
-> To: Denise Peppard <[REDACTED]>, Ruth Brennan <
+> To: [Local Resident A] <[REDACTED]>, [Local Resident B] <
 > [REDACTED]>
 >
 >
@@ -2027,13 +2027,13 @@ On Mon 30 Nov 2026, 12:44 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 >
 >
 >
-> On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
+> On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]> wrote:
 >
 > That actually sounds good
 >
 >
 >
-> On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
+> On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]> wrote:
 >
 >
 >
@@ -2209,8 +2209,8 @@ On Mon 30 Nov 2026, 12:44 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 
 ## Message 12 (ID: 1a22cb6d6d354480)
 - **Date:** Mon, 30 Nov 2026 13:47:49 +0000
-- **From:** Ruth Brennan <[REDACTED]>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** [Local Resident B] <[REDACTED]>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** Re: [External] Fwd: Final Report from the Dublin Rathdown Bus Survey
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image002.jpg [image/jpeg, 271658B]
 
@@ -2218,7 +2218,7 @@ Thank you for the update.
 
 Kind regards,
 
-Ruth Brennan
+[Local Resident B]
 
 
 Principal
@@ -2233,7 +2233,7 @@ Phone: (01) 296 3017
 
 
 
-On Mon, 30 Nov 2026 at 13:44, Brian Ward <brian.g.ward@gmail.com> wrote:
+On Mon, 30 Nov 2026 at 13:44, Brian Ward <[REDACTED_EMAIL]> wrote:
 
 > Thank you Shay
 >
@@ -2318,7 +2318,7 @@ On Mon, 30 Nov 2026 at 13:44, Brian Ward <brian.g.ward@gmail.com> wrote:
 >>
 >>
 >>
->> *From:* Brian Ward <brian.g.ward@gmail.com>
+>> *From:* Brian Ward <[REDACTED_EMAIL]>
 >> *Sent:* Tuesday 17 November 2026 20:27
 >> *To:* Shay Brennan <Shay.Brennan@oireachtas.ie>
 >> *Subject:* Re: [External] Fwd: Final Report from the Dublin Rathdown Bus
@@ -2382,10 +2382,10 @@ On Mon, 30 Nov 2026 at 13:44, Brian Ward <brian.g.ward@gmail.com> wrote:
 >>
 >>
 >>
->> *From:* Brian Ward <brian.g.ward@gmail.com>
+>> *From:* Brian Ward <[REDACTED_EMAIL]>
 >> *Sent:* Tuesday 17 November 2026 15:21
 >> *To:* Shay Brennan <Shay.Brennan@oireachtas.ie>
->> *Cc:* Denise Peppard <[REDACTED]>; Ruth Brennan <
+>> *Cc:* [Local Resident A] <[REDACTED]>; [Local Resident B] <
 >> [REDACTED]>
 >> *Subject:* [External] Fwd: Final Report from the Dublin Rathdown Bus
 >> Survey
@@ -2409,10 +2409,10 @@ On Mon, 30 Nov 2026 at 13:44, Brian Ward <brian.g.ward@gmail.com> wrote:
 >>
 >>
 >> ---------- Forwarded message ---------
->> From: *Brian Ward* <brian.g.ward@gmail.com>
+>> From: *Brian Ward* <[REDACTED_EMAIL]>
 >> Date: Tue 17 Nov 2026, 07:48
 >> Subject: Re: Final Report from the Dublin Rathdown Bus Survey
->> To: Denise Peppard <[REDACTED]>, Ruth Brennan <
+>> To: [Local Resident A] <[REDACTED]>, [Local Resident B] <
 >> [REDACTED]>
 >>
 >>
@@ -2452,13 +2452,13 @@ On Mon, 30 Nov 2026 at 13:44, Brian Ward <brian.g.ward@gmail.com> wrote:
 >>
 >>
 >>
->> On Fri 18 Sept 2026, 18:43 Denise Peppard, <[REDACTED]> wrote:
+>> On Fri 18 Sept 2026, 18:43 [Local Resident A], <[REDACTED]> wrote:
 >>
 >> That actually sounds good
 >>
 >>
 >>
->> On Fri 18 Sept 2026, 18:11 Brian Ward, <brian.g.ward@gmail.com> wrote:
+>> On Fri 18 Sept 2026, 18:11 Brian Ward, <[REDACTED_EMAIL]> wrote:
 >>
 >>
 >>

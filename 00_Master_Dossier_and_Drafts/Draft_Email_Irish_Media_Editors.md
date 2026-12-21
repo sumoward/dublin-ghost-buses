@@ -26,7 +26,7 @@ The NTA's own subsequent releases flatly contradict that denial:
 In February 2026 (`FOI 2026-0030`), the NTA inadvertently emailed me a draft Word document (`FOI2026-0030BrianGWard_ND Suggestions.docx`) containing its **unredacted internal staff email chain** (and even mislabelled the Route 14 Excel tab as "Route 15").
 
 Those leaked internal messages expose sharp gaps between what officials say privately and what they tell the public:
-- **Private Admission vs. Public Denial:** On 26 January, NTA Director Bernard Higgins wrote internally of my ghost-bus query: *"Item two will [turn up records]."* Nine days later, the NTA formally told me zero records existed. (On appeal, the NTA claimed Mr Higgins had "inadvertently" misread my request.)
+- **Private Admission vs. Public Denial:** On 26 January, NTA Director [NTA Official] wrote internally of my ghost-bus query: *"Item two will [turn up records]."* Nine days later, the NTA formally told me zero records existed. (On appeal, the NTA claimed Mr Higgins had "inadvertently" misread my request.)
 - **Data Capability Contradiction:** On the same day, another NTA officer wrote internally that peak-hour Route 14 data could be pulled *"easily enough from DMS"* (the NTA's Data Management System). Days later, the NTA refused peak-hour breakdowns on the grounds that only aggregate period figures were held—yet two months later (`FOI 2026-0060`) it easily extracted half-hourly AM peak running times (`07:00`–`09:30`) across the entire high-frequency network.
 
 ---
@@ -70,5 +70,5 @@ Yours faithfully,
 
 **Brian G. Ward**
 Ballinteer, Dublin 16
-Email: brian.g.ward@gmail.com
+Email: [REDACTED_EMAIL]
 Phone: [Add your mobile number]

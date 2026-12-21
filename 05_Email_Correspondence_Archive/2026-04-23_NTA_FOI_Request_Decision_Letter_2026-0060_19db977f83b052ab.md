@@ -2,8 +2,8 @@
 
 ## Message 1 (ID: 19db977f83b052ab)
 - **Date:** Thu, 23 Apr 2026 08:31:23 +0000
-- **From:** Helen Scully <Helen.Scully@nationaltransport.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
+- **From:** [NTA Official] <[NTA Staff Email Redacted]>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** NTA: FOI Request – Decision Letter 2026-0060
 - **Attachments:** image001.jpg [image/jpeg, 10175B], Running Times Export - Dublin Bus high frequency routes February - 2023-2025.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 207929B], Schedule of Records FOI 2026-0060.pdf [application/pdf, 146827B], FOI 2026-0060 Decision Letter.pdf [application/pdf, 383511B], Q3 2023 to Q2 2025 Dublin Bus Performance Report - Punctuality.pdf [application/pdf, 404399B], 3743-IRE RTPI Dublin Bus Data Q1 2023 final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 762723B], 3788-IRE RTPI Dublin Bus Data Q2 2023 final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 742149B], 3798-IRE RTPI Dublin Bus Data Q3 2023 final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 767430B], 3843-IRE RTPI Dublin Bus Data Q1 2024 - Final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 773195B], 3845-IRE RTPI Dublin Bus Data Q3 2024 Final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 6076334B], 3817-IRE RTPI Dublin Bus Data Q4 2023 final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 770626B], 3846-IRE RTPI Dublin Bus Data Q4 2024 - Final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 6024130B], 3922-IRE RTPI Quarterly Dublin Bus Data Q3 2025 Final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 6194869B], 3923-IRE RTPI Quarterly Dublin Bus Data Q1 2025 Final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 6047129B], 3924-IRE RTPI Quarterly Dublin Bus Data Q2 2025 Final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 6034999B]
@@ -39,11 +39,11 @@ File below to be sent in follow-up email, as size is too large:
 I trust that this meets your requirements.
 
 Regards,
-Helen Scully
+[NTA Official]
 
 
 [A close-up of a card  AI-generated content may be incorrect.]
-Helen Scully
+[NTA Official]
 
 Public Transport Services Executive
 
@@ -51,7 +51,7 @@ National Transport Authority |Údarás Náisúnta Iompair
 
 Address: Teach Mhargadh an Fhéir, Margadh na Feirme, Baile Átha Cliath 7, D07 CF98 | Haymarket House, Smithfield, Dublin 7, D07 CF98
 
-Email: helen.scully@nationaltransport.ie<mailto:helen.scully@nationaltransport.ie>
+Email: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 
 Website: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 
@@ -75,8 +75,8 @@ The information in this email is confidential and may be legally privileged. It 
 
 ## Message 2 (ID: 19db9785ab717bed)
 - **Date:** Thu, 23 Apr 2026 08:32:30 +0000
-- **From:** Helen Scully <Helen.Scully@nationaltransport.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
+- **From:** [NTA Official] <[NTA Staff Email Redacted]>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** RE: NTA: FOI Request – Decision Letter 2026-0060
 - **Attachments:** image001.jpg [image/jpeg, 10175B], 3964-IRE RTPI Quarterly Dublin Bus Data Q4 2025 Final.xlsx [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 6219544B]
@@ -90,9 +90,9 @@ Please see attached final record:
 Regards,
 Helen
 
-From: Helen Scully
+From: [NTA Official]
 Sent: Thursday 23 April 2026 09:31
-To: 'brian.g.ward@gmail.com' <brian.g.ward@gmail.com>
+To: '[REDACTED_EMAIL]' <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject: NTA: FOI Request – Decision Letter 2026-0060
 
@@ -127,11 +127,11 @@ File below to be sent in follow-up email, as size is too large:
 I trust that this meets your requirements.
 
 Regards,
-Helen Scully
+[NTA Official]
 
 
 [A close-up of a card  AI-generated content may be incorrect.]
-Helen Scully
+[NTA Official]
 
 Public Transport Services Executive
 
@@ -139,7 +139,7 @@ National Transport Authority |Údarás Náisúnta Iompair
 
 Address: Teach Mhargadh an Fhéir, Margadh na Feirme, Baile Átha Cliath 7, D07 CF98 | Haymarket House, Smithfield, Dublin 7, D07 CF98
 
-Email: helen.scully@nationaltransport.ie<mailto:helen.scully@nationaltransport.ie>
+Email: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 
 Website: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 

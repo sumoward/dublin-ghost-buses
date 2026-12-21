@@ -2,8 +2,8 @@
 
 ## Message 1 (ID: 19ce659e126efa18)
 - **Date:** Fri, 13 Mar 2026 08:39:30 +0000
-- **From:** Aoife Smith <Aoife.Smith@nationaltransport.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
+- **From:** [NTA Official] <[NTA Staff Email Redacted]>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** Re: Acknowledgement of your FOI request 2026-0061
 - **Attachments:** image001.png [image/png, 36044B], Outlook-pbylxmei.png [image/png, 6411B]
@@ -23,7 +23,7 @@ Aoife
 
 [cid:d1957900-d9a7-4443-a990-79cd0576813f]
 
-Aoife Smith
+[NTA Official]
 
 Communications Officer
 
@@ -35,7 +35,7 @@ National Transport Authority | Údarás Náisiúnta Iompair
 
 A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 
-E: aoife.smith@nationaltransport.ie<mailto:aoife.smith@nationaltransport.ie>
+E: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 
 W: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 
@@ -48,8 +48,8 @@ In accordance with NTA’s Right to Disconnect policy, if you are receiving this
 ________________________________
 From: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Sent: 25 February 2026 16:54
-To: brian.g.ward@gmail.com <brian.g.ward@gmail.com>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>; Aoife Smith <Aoife.Smith@nationaltransport.ie>
+To: [REDACTED_EMAIL] <[REDACTED_EMAIL]>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>; [NTA Official] <[NTA Staff Email Redacted]>
 Subject: NTA: Acknowledgement of your FOI request 2026-0061
 
 
@@ -87,7 +87,7 @@ I refer to your FOI request under the Freedom of Information Act 2014 for record
 
 
 
-The Decision Maker handling your FOI request is Aoife Smith who may be contacted at Aoife.Smith@nationaltransport.ie<mailto:Aoife.Smith@nationaltransport.ie> should you have any questions or concerns relating to your request.
+The Decision Maker handling your FOI request is [NTA Official] who may be contacted at [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]> should you have any questions or concerns relating to your request.
 
 A final decision on your request would normally be sent to you within 4 weeks, where a week is defined as 5 working days excluding the weekend and public holidays. Due to the St Patrick’s Day Public Holiday on Tuesday 17 March 2026, this means that you can expect a decision letter to issue not later than Tuesday 24 March 2026.
 
@@ -113,7 +113,7 @@ Yours sincerely,
 
 
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -128,7 +128,7 @@ Senior Public Affairs Officer
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Monday 23 February 2026 11:59
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject:
@@ -186,16 +186,16 @@ The information in this email is confidential and may be legally privileged. It 
 
 ## Message 2 (ID: 19ce6677a12de4e7)
 - **Date:** Fri, 13 Mar 2026 08:54:26 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Aoife Smith <Aoife.Smith@nationaltransport.ie>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [NTA Official] <[NTA Staff Email Redacted]>
 - **Subject:** Re: Acknowledgement of your FOI request 2026-0061
 - **Attachments:** image001.png [image/png, 36044B], Outlook-pbylxmei.png [image/png, 6411B], Outlook-pbylxmei.png [image/png, 6411B], image001.png [image/png, 36044B]
 
-Of course. 0838704591.
+Of course. [REDACTED_PHONE].
 
 Brian G Ward
 
-On Fri 13 Mar 2026, 08:39 Aoife Smith, <Aoife.Smith@nationaltransport.ie>
+On Fri 13 Mar 2026, 08:39 [NTA Official], <[NTA Staff Email Redacted]>
 wrote:
 
 > Good morning Mr Ward,
@@ -210,7 +210,7 @@ wrote:
 >
 >
 >
-> *Aoife Smith*
+> *[NTA Official]*
 >
 > Communications Officer
 >
@@ -222,7 +222,7 @@ wrote:
 >
 > A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 >
-> E: *aoife.smith@nationaltransport.ie <aoife.smith@nationaltransport.ie>*
+> E: *[NTA Staff Email Redacted] <[NTA Staff Email Redacted]>*
 >
 > W: *www.nationaltransport.ie <http://www.nationaltransport.ie/>*
 >
@@ -238,10 +238,10 @@ wrote:
 > *From:* Freedom of Information NTA <
 > FreedomofInformation.NTA@nationaltransport.ie>
 > *Sent:* 25 February 2026 16:54
-> *To:* brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+> *To:* [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 > *Cc:* Freedom of Information NTA <
-> FreedomofInformation.NTA@nationaltransport.ie>; Aoife Smith <
-> Aoife.Smith@nationaltransport.ie>
+> FreedomofInformation.NTA@nationaltransport.ie>; [NTA Official] <
+> [NTA Staff Email Redacted]>
 > *Subject:* NTA: Acknowledgement of your FOI request 2026-0061
 >
 >
@@ -296,8 +296,8 @@ wrote:
 >
 >
 >
-> The Decision Maker handling your FOI request is Aoife Smith who may be
-> contacted at Aoife.Smith@nationaltransport.ie should you have any
+> The Decision Maker handling your FOI request is [NTA Official] who may be
+> contacted at [NTA Staff Email Redacted] should you have any
 > questions or concerns relating to your request.
 >
 > A final decision on your request would normally be sent to you within 4
@@ -347,7 +347,7 @@ wrote:
 >
 >
 >
-> Neil Doherty
+> [NTA Official]
 > Senior Public Affairs Officer
 >
 >
@@ -360,7 +360,7 @@ wrote:
 >
 >
 >
-> *From:* Brian Ward <brian.g.ward@gmail.com>
+> *From:* Brian Ward <[REDACTED_EMAIL]>
 > *Sent:* Monday 23 February 2026 11:59
 > *To:* Freedom of Information NTA <
 > FreedomofInformation.NTA@nationaltransport.ie>
@@ -453,18 +453,18 @@ wrote:
 
 ## Message 3 (ID: 19ce6679ed92a016)
 - **Date:** Fri, 13 Mar 2026 08:54:35 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Acknowledgement of your FOI request 2026-0061
 - **Attachments:** image001.png [image/png, 36044B], Outlook-pbylxmei.png [image/png, 6411B], Outlook-pbylxmei.png [image/png, 6411B], image001.png [image/png, 36044B]
 
 Brian G Ward
 
 ---------- Forwarded message ---------
-From: Aoife Smith <Aoife.Smith@nationaltransport.ie>
+From: [NTA Official] <[NTA Staff Email Redacted]>
 Date: Fri 13 Mar 2026, 08:39
 Subject: Re: Acknowledgement of your FOI request 2026-0061
-To: brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+To: [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 
@@ -481,7 +481,7 @@ Aoife
 
 
 
-*Aoife Smith*
+*[NTA Official]*
 
 Communications Officer
 
@@ -493,7 +493,7 @@ National Transport Authority | Údarás Náisiúnta Iompair
 
 A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 
-E: *aoife.smith@nationaltransport.ie <aoife.smith@nationaltransport.ie>*
+E: *[NTA Staff Email Redacted] <[NTA Staff Email Redacted]>*
 
 W: *www.nationaltransport.ie <http://www.nationaltransport.ie/>*
 
@@ -509,10 +509,10 @@ action outside of your own working hours.*
 *From:* Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 *Sent:* 25 February 2026 16:54
-*To:* brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+*To:* [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 *Cc:* Freedom of Information NTA <
-FreedomofInformation.NTA@nationaltransport.ie>; Aoife Smith <
-Aoife.Smith@nationaltransport.ie>
+FreedomofInformation.NTA@nationaltransport.ie>; [NTA Official] <
+[NTA Staff Email Redacted]>
 *Subject:* NTA: Acknowledgement of your FOI request 2026-0061
 
 
@@ -567,8 +567,8 @@ request]*
 
 
 
-The Decision Maker handling your FOI request is Aoife Smith who may be
-contacted at Aoife.Smith@nationaltransport.ie should you have any questions
+The Decision Maker handling your FOI request is [NTA Official] who may be
+contacted at [NTA Staff Email Redacted] should you have any questions
 or concerns relating to your request.
 
 A final decision on your request would normally be sent to you within 4
@@ -618,7 +618,7 @@ Yours sincerely,
 
 
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -631,7 +631,7 @@ Senior Public Affairs Officer
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Monday 23 February 2026 11:59
 *To:* Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
@@ -723,8 +723,8 @@ notice, available at https://www.nationaltransport.ie/privacy-statement/
 
 ## Message 4 (ID: 19ce71f3b87e2d62)
 - **Date:** Fri, 13 Mar 2026 12:14:58 +0000
-- **From:** Aoife Smith <Aoife.Smith@nationaltransport.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
+- **From:** [NTA Official] <[NTA Staff Email Redacted]>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** Re: Acknowledgement of your FOI request 2026-0061
 - **Attachments:** image001.png [image/png, 36044B], Outlook-syy20i1b.png [image/png, 6411B], FOI Request Decision Letter 2026-0061.docx [application/vnd.openxmlformats-officedocument.wordprocessingml.document, 314477B], FOI Requests 2024 - Section 30(1)(a).xlsm [application/vnd.ms-excel.sheet.macroenabled.12, 16569B], FOI Requests 2025 - Section 30(1)(a).xlsm [application/vnd.ms-excel.sheet.macroenabled.12, 14853B], Schedule of Records - FOI 2026-0061.docx [application/vnd.openxmlformats-officedocument.wordprocessingml.document, 32467B]
@@ -739,14 +739,14 @@ Please find attached my decision to part-grant your FOI Request 2026-0061. Attac
 
 Kind regards,
 
-Aoife Smith
+[NTA Official]
 
 
 
 
 [cid:d5bc5fee-1532-472e-b7be-c3a641b44026]
 
-Aoife Smith
+[NTA Official]
 
 Communications Officer
 
@@ -758,7 +758,7 @@ National Transport Authority | Údarás Náisiúnta Iompair
 
 A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 
-E: aoife.smith@nationaltransport.ie<mailto:aoife.smith@nationaltransport.ie>
+E: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 
 W: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 
@@ -771,8 +771,8 @@ In accordance with NTA’s Right to Disconnect policy, if you are receiving this
 ________________________________
 From: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Sent: 25 February 2026 16:54
-To: brian.g.ward@gmail.com <brian.g.ward@gmail.com>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>; Aoife Smith <Aoife.Smith@nationaltransport.ie>
+To: [REDACTED_EMAIL] <[REDACTED_EMAIL]>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>; [NTA Official] <[NTA Staff Email Redacted]>
 Subject: NTA: Acknowledgement of your FOI request 2026-0061
 
 
@@ -810,7 +810,7 @@ I refer to your FOI request under the Freedom of Information Act 2014 for record
 
 
 
-The Decision Maker handling your FOI request is Aoife Smith who may be contacted at Aoife.Smith@nationaltransport.ie<mailto:Aoife.Smith@nationaltransport.ie> should you have any questions or concerns relating to your request.
+The Decision Maker handling your FOI request is [NTA Official] who may be contacted at [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]> should you have any questions or concerns relating to your request.
 
 A final decision on your request would normally be sent to you within 4 weeks, where a week is defined as 5 working days excluding the weekend and public holidays. Due to the St Patrick’s Day Public Holiday on Tuesday 17 March 2026, this means that you can expect a decision letter to issue not later than Tuesday 24 March 2026.
 
@@ -836,7 +836,7 @@ Yours sincerely,
 
 
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -851,7 +851,7 @@ Senior Public Affairs Officer
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Monday 23 February 2026 11:59
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject:
@@ -909,18 +909,18 @@ The information in this email is confidential and may be legally privileged. It 
 
 ## Message 5 (ID: 19ce7a76e97e33ee)
 - **Date:** Fri, 13 Mar 2026 14:43:54 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Acknowledgement of your FOI request 2026-0061
 - **Attachments:** image001.png [image/png, 36044B], Outlook-syy20i1b.png [image/png, 6411B], image001.png [image/png, 36044B], Outlook-syy20i1b.png [image/png, 6411B], FOI Request Decision Letter 2026-0061.docx [application/vnd.openxmlformats-officedocument.wordprocessingml.document, 314477B], FOI Requests 2024 - Section 30(1)(a).xlsm [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 16569B], FOI Requests 2025 - Section 30(1)(a).xlsm [application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 14853B], Schedule of Records - FOI 2026-0061.docx [application/vnd.openxmlformats-officedocument.wordprocessingml.document, 32467B]
 
 Brian G Ward
 
 ---------- Forwarded message ---------
-From: Aoife Smith <Aoife.Smith@nationaltransport.ie>
+From: [NTA Official] <[NTA Staff Email Redacted]>
 Date: Fri 13 Mar 2026, 12:15
 Subject: Re: Acknowledgement of your FOI request 2026-0061
-To: brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+To: [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 
@@ -936,11 +936,11 @@ Attached with the email is a schedule of records and the records.
 
 Kind regards,
 
-Aoife Smith
+[NTA Official]
 
 
 
-*Aoife Smith*
+*[NTA Official]*
 
 Communications Officer
 
@@ -952,7 +952,7 @@ National Transport Authority | Údarás Náisiúnta Iompair
 
 A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 
-E: *aoife.smith@nationaltransport.ie <aoife.smith@nationaltransport.ie>*
+E: *[NTA Staff Email Redacted] <[NTA Staff Email Redacted]>*
 
 W: *www.nationaltransport.ie <http://www.nationaltransport.ie/>*
 
@@ -968,10 +968,10 @@ action outside of your own working hours.*
 *From:* Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 *Sent:* 25 February 2026 16:54
-*To:* brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+*To:* [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 *Cc:* Freedom of Information NTA <
-FreedomofInformation.NTA@nationaltransport.ie>; Aoife Smith <
-Aoife.Smith@nationaltransport.ie>
+FreedomofInformation.NTA@nationaltransport.ie>; [NTA Official] <
+[NTA Staff Email Redacted]>
 *Subject:* NTA: Acknowledgement of your FOI request 2026-0061
 
 
@@ -1026,8 +1026,8 @@ request]*
 
 
 
-The Decision Maker handling your FOI request is Aoife Smith who may be
-contacted at Aoife.Smith@nationaltransport.ie should you have any questions
+The Decision Maker handling your FOI request is [NTA Official] who may be
+contacted at [NTA Staff Email Redacted] should you have any questions
 or concerns relating to your request.
 
 A final decision on your request would normally be sent to you within 4
@@ -1077,7 +1077,7 @@ Yours sincerely,
 
 
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -1090,7 +1090,7 @@ Senior Public Affairs Officer
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Monday 23 February 2026 11:59
 *To:* Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>

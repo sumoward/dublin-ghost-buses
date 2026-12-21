@@ -20,7 +20,7 @@ show: [[Key-Findings]].
 - **Asked:** Route 14 lost kilometres and Excess Wait Time, including peak
   time-bands 07:30–09:00 and 15:00–17:00.
 - **Decided:** initial decision 19 February 2026 (decision-maker Breandán
-  Meskell); internal review 12 March 2026 (Ivor Kelly).
+  Meskell); internal review 12 March 2026 ([NTA Official]).
 - **Released:** P1–P9 2025 lost km and EWT initially; Q4 2025 lost km
   (P10–P13) on internal review. Record 1 (`Record 1 - Route 14 Lost KMs
   P1-13 2025.xlsx`) is the source of the 6.49% headline figure.
@@ -38,7 +38,7 @@ show: [[Key-Findings]].
 
 - **Asked:** TFI Live "ghost bus" defect records and metrics assessing TFI
   Live accuracy on Route 14 (split from FOI 2026-0030).
-- **Decided:** refused 4 February 2026 (Barry Dorgan) under s.15(1)(a) —
+- **Decided:** refused 4 February 2026 ([NTA Official]) under s.15(1)(a) —
   "ghost bus" is a media term, not a technical term used by the NTA; no
   records exist; "nothing wrong with how the TFI Live app is working".
   Internal review 21 April 2026 (Philip L'Estrange) **upheld** the refusal by
@@ -56,7 +56,7 @@ show: [[Key-Findings]].
   using TFI Live; February 2023–2025 AM-peak runtimes and any runtime-creep
   assessments; Route 14 early departures and associated deduction logs.
   Submitted 23 February 2026, clarified 23 March, extension notified 24 March.
-- **Decided:** part-granted 23 April 2026 (Helen Scully).
+- **Decided:** part-granted 23 April 2026 ([NTA Official]).
 - **Released:** 11 quarterly Tracsis RTPI audit workbooks (Q1 2023–Q4 2025) in
   `03_NTA_Quarterly_RTPI_Audits_2023-2025/`; the Running Times Export and NTA
   reliability/punctuality reports in `02_.../`.
@@ -71,7 +71,7 @@ show: [[Key-Findings]].
 
 - **Asked:** NTA usage statistics for s.30(1)(a) 2023–2025, and records on
   planning electronic (EFT) payment for FOI internal-review fees.
-- **Decided:** part-granted 13 March 2026 (Aoife Smith).
+- **Decided:** part-granted 13 March 2026 ([NTA Official]).
 - **Released:** 2024 and 2025 s.30(1)(a) logs
   (`FOI Requests 2024/2025 - Section 30(1)(a).xlsm` in `01_.../`): 5 uses in
   598 requests across 2023–2025 (0.84%), versus 3 of 43 (7.0%) in early 2026.
@@ -86,7 +86,7 @@ show: [[Key-Findings]].
   2026–2027 change requests, and removal of scheduled-time defaults when no
   vehicle is tracking. Created 26 March 2026 from part of the FOI 2026-0042
   internal review.
-- **Decided:** part-granted 17 April 2026 (Barry Dorgan), records supplied as
+- **Decided:** part-granted 17 April 2026 ([NTA Official]), records supplied as
   a 51-record downloadable bundle.
 - **Granted (per schedule):** 12 RTPI workbooks including Q2 2024
   (`3844-IRE`, Record 006); operator compliance issue log (Record 042);

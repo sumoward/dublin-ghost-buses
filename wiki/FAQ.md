@@ -34,7 +34,7 @@ their work contact details remain as part of the public correspondence
 record. No documents were withheld.
 
 **I am named in a document and want a correction.**
-Open an issue on the repo or email brian.g.ward@gmail.com. Factual corrections
+Open an issue on the repo or email [REDACTED_EMAIL]. Factual corrections
 with sources are welcome and will be credited; privacy concerns from private
 individuals will be reviewed promptly. See `SECURITY.md` in the repo.
 

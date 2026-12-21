@@ -3,7 +3,7 @@
 ## Message 1 (ID: 19cd3de29592e3e3)
 - **Date:** Mon, 9 Mar 2026 18:31:14 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** NTA: Acknowledgement of your FOI request 2026-0060
 - **Attachments:** image001.png [image/png, 36044B]
@@ -41,7 +41,7 @@ Please do not hesitate to contact me if you have any queries in respect of this 
 
 Yours sincerely,
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -49,7 +49,7 @@ Senior Public Affairs Officer
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Monday 23 February 2026 11:32
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject: Request for Information under the Freedom of Information Act 2014
@@ -126,8 +126,8 @@ The information in this email is confidential and may be legally privileged. It 
 
 ## Message 2 (ID: 19cd3e4e8984c4b6)
 - **Date:** Mon, 9 Mar 2026 18:38:39 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: NTA: Acknowledgement of your FOI request 2026-0060
 - **Attachments:** image001.png [image/png, 36044B], image001.png [image/png, 36044B]
 
@@ -138,7 +138,7 @@ From: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 Date: Mon 9 Mar 2026, 18:31
 Subject: NTA: Acknowledgement of your FOI request 2026-0060
-To: Brian Ward <brian.g.ward@gmail.com>
+To: Brian Ward <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 
@@ -251,7 +251,7 @@ Yours sincerely,
 
 
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -264,7 +264,7 @@ Senior Public Affairs Officer
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Monday 23 February 2026 11:32
 *To:* Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>

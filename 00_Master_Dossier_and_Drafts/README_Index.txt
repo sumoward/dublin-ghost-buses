@@ -1,5 +1,5 @@
 ﻿NTA & DUBLIN BUS ROUTES (ROUTE 14 & NETWORK) — COMPLETE EVIDENCE PACK
-Compiled: 8 December 2026 | Prepared for: Brian G. Ward (brian.g.ward@gmail.com)
+Compiled: 8 December 2026 | Prepared for: Brian G. Ward ([REDACTED_EMAIL])
 
 FOLDER CONTENTS
 ===============

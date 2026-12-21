@@ -2,7 +2,7 @@
 
 ## Message 1 (ID: 1a240267b6677fb7)
 - **Date:** Fri, 4 Dec 2026 02:23:13 -0600
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** Shay.Brennan@oireachtas.ie
 - **Subject:** Route 14 – Further Ghost Bus Incident & NTA FOI Concerns
 
@@ -30,15 +30,15 @@ Brian G Ward
 
 ## Message 2 (ID: 1a240276eba343b7)
 - **Date:** Fri, 4 Dec 2026 08:24:15 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Ruth Brennan <[REDACTED]>
-- **Cc:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident B] <[REDACTED]>
+- **Cc:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Route 14 – Further Ghost Bus Incident & NTA FOI Concerns
 
 Brian G Ward
 
 ---------- Forwarded message ---------
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Date: Fri 4 Dec 2026, 08:23
 Subject: Route 14 – Further Ghost Bus Incident & NTA FOI Concerns
 To: <Shay.Brennan@oireachtas.ie>

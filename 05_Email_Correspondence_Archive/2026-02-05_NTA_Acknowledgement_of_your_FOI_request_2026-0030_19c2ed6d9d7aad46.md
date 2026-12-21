@@ -3,7 +3,7 @@
 ## Message 1 (ID: 19c2ed6d9d7aad46)
 - **Date:** Thu, 5 Feb 2026 17:25:52 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** NTA: Acknowledgement of your FOI request 2026-0030
 - **Attachments:** image001.png [image/png, 36044B]
@@ -33,7 +33,7 @@ Please do not hesitate to contact me if you have any queries in respect of this 
 
 Yours sincerely,
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -41,13 +41,13 @@ Senior Public Affairs Officer
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <Info@nationaltransport.ie>; Hugh Creegan <Hugh.Creegan@nationaltransport.ie>; Derek Malone <Derek.Malone@nationaltransport.ie>
+To: Info <Info@nationaltransport.ie>; [NTA Official] <[NTA Staff Email Redacted]>; [NTA Official] <[NTA Staff Email Redacted]>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie>; sinead.gibney@oireachtas.ie; maeve.oconnell@oireachtas.ie; Neale Richmond <neale.richmond@oireachtas.ie>; Ballinteer Educate Together National School <info@ballinteeretns.ie>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
-You don't often get email from brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
+You don't often get email from [REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
 CAUTION: This email originated from outside of the organization. Do not click links or open attachments unless you recognize the sender and know the content is safe.
 
 

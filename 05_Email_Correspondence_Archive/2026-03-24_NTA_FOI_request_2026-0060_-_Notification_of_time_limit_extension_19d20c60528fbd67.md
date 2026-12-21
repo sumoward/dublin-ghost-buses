@@ -3,7 +3,7 @@
 ## Message 1 (ID: 19d20c60528fbd67)
 - **Date:** Tue, 24 Mar 2026 16:55:35 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** NTA: FOI request 2026-0060 - Notification of time limit extension
 - **Attachments:** image001.png [image/png, 36044B]
@@ -31,14 +31,14 @@ You should state that you are are seeking a review of the matter and provide a c
 You should make your appeal within 2 weeks from the date of this notification, where a day is defined as a working day excluding the weekend and public holidays. The making of a late appeal may be permitted in appropriate circumstances. If an appeal is made by you and accepted by the Information Commissioner, they will fully investigate and consider the matter and issue a fresh decision.
 Please do not hesitate to contact me if you have any queries in respect of this notification.
 Yours Sincerely,
-Neil Doherty
+[NTA Official]
 
 [cid:image001.png@01DCBBAF.07C16CE0]
 
 
 From: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Sent: Monday 9 March 2026 18:31
-To: Brian Ward <brian.g.ward@gmail.com>
+To: Brian Ward <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject: NTA: Acknowledgement of your FOI request 2026-0060
 
@@ -74,7 +74,7 @@ Please do not hesitate to contact me if you have any queries in respect of this 
 
 Yours sincerely,
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -82,7 +82,7 @@ Senior Public Affairs Officer
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Sent: Monday 23 February 2026 11:32
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>
 Subject: Request for Information under the Freedom of Information Act 2014

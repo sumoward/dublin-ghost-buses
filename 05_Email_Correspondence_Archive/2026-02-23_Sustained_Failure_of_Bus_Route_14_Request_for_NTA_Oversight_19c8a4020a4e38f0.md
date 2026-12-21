@@ -2,7 +2,7 @@
 
 ## Message 1 (ID: 19c8a420e2132db8)
 - **Date:** Mon, 23 Feb 2026 11:28:30 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** undisclosed-recipients:;
 - **Subject:** Sustained Failure of Bus Route 14 – Request for NTA Oversight
 - **Attachments:** Q3-2023-to-Q2-2025-Dublin-Bus-Performance-Report-Reliability.pdf [application/pdf, 694421B], Q3-2023-to-Q2-2025-Dublin-Bus-Punctuality-Report-Route-by-Route.pdf [application/pdf, 760922B]
@@ -85,8 +85,8 @@ Brian G Ward
 
 ## Message 2 (ID: 19c8a5c80afbcfaa)
 - **Date:** Mon, 23 Feb 2026 11:56:53 +0000
-- **From:** Ruth Brennan <[REDACTED]>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** [Local Resident B] <[REDACTED]>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** Re: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 Thank you for all the work you are doing on this Brian. I will raise it at
@@ -94,7 +94,7 @@ my next Board meeting also.
 
 Kind regards,
 
-Ruth Brennan
+[Local Resident B]
 
 
 Principal
@@ -109,7 +109,7 @@ Phone: (01) 296 3017
 
 
 
-On Mon, 23 Feb 2026 at 11:28, Brian Ward <brian.g.ward@gmail.com> wrote:
+On Mon, 23 Feb 2026 at 11:28, Brian Ward <[REDACTED_EMAIL]> wrote:
 
 >
 > Dear Deputy,
@@ -191,8 +191,8 @@ On Mon, 23 Feb 2026 at 11:28, Brian Ward <brian.g.ward@gmail.com> wrote:
 
 ## Message 3 (ID: 19c8a6387f70d5c1)
 - **Date:** Mon, 23 Feb 2026 12:05:03 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Ruth Brennan <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident B] <[REDACTED]>
 - **Subject:** Re: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 Thank you Ruth. As I learn more I will share the information with you and
@@ -202,7 +202,7 @@ Regards
 
 Brian
 
-On Mon, 23 Feb 2026 at 11:57, Ruth Brennan <[REDACTED]>
+On Mon, 23 Feb 2026 at 11:57, [Local Resident B] <[REDACTED]>
 wrote:
 
 > Thank you for all the work you are doing on this Brian. I will raise it at
@@ -210,7 +210,7 @@ wrote:
 >
 > Kind regards,
 >
-> Ruth Brennan
+> [Local Resident B]
 >
 >
 > Principal
@@ -225,7 +225,7 @@ wrote:
 >
 >
 >
-> On Mon, 23 Feb 2026 at 11:28, Brian Ward <brian.g.ward@gmail.com> wrote:
+> On Mon, 23 Feb 2026 at 11:28, Brian Ward <[REDACTED_EMAIL]> wrote:
 >
 >>
 >> Dear Deputy,
@@ -312,8 +312,8 @@ Brian G Ward
 
 ## Message 4 (ID: 19c8a6b09caceaea)
 - **Date:** Mon, 23 Feb 2026 12:12:44 +0000
-- **From:** Ruth Brennan <[REDACTED]>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** [Local Resident B] <[REDACTED]>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** Re: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 Can I link in with you before I publish my board report to ensure I have
@@ -322,7 +322,7 @@ of March. I usually prepare the report a week in advance.
 
 Kind regards,
 
-Ruth Brennan
+[Local Resident B]
 
 
 Principal
@@ -337,7 +337,7 @@ Phone: (01) 296 3017
 
 
 
-On Mon, 23 Feb 2026 at 12:05, Brian Ward <brian.g.ward@gmail.com> wrote:
+On Mon, 23 Feb 2026 at 12:05, Brian Ward <[REDACTED_EMAIL]> wrote:
 
 > Thank you Ruth. As I learn more I will share the information with you and
 > our TDs.
@@ -346,7 +346,7 @@ On Mon, 23 Feb 2026 at 12:05, Brian Ward <brian.g.ward@gmail.com> wrote:
 >
 > Brian
 >
-> On Mon, 23 Feb 2026 at 11:57, Ruth Brennan <[REDACTED]>
+> On Mon, 23 Feb 2026 at 11:57, [Local Resident B] <[REDACTED]>
 > wrote:
 >
 >> Thank you for all the work you are doing on this Brian. I will raise it
@@ -354,7 +354,7 @@ On Mon, 23 Feb 2026 at 12:05, Brian Ward <brian.g.ward@gmail.com> wrote:
 >>
 >> Kind regards,
 >>
->> Ruth Brennan
+>> [Local Resident B]
 >>
 >>
 >> Principal
@@ -369,7 +369,7 @@ On Mon, 23 Feb 2026 at 12:05, Brian Ward <brian.g.ward@gmail.com> wrote:
 >>
 >>
 >>
->> On Mon, 23 Feb 2026 at 11:28, Brian Ward <brian.g.ward@gmail.com> wrote:
+>> On Mon, 23 Feb 2026 at 11:28, Brian Ward <[REDACTED_EMAIL]> wrote:
 >>
 >>>
 >>> Dear Deputy,
@@ -457,15 +457,15 @@ On Mon, 23 Feb 2026 at 12:05, Brian Ward <brian.g.ward@gmail.com> wrote:
 
 ## Message 5 (ID: 19c8b33e0088d5d7)
 - **Date:** Mon, 23 Feb 2026 15:52:38 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Ruth Brennan <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident B] <[REDACTED]>
 - **Subject:** Re: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 Happy to do that, when suits you?
 
 Brian G Ward
 
-On Mon 23 Feb 2026, 12:13 Ruth Brennan, <[REDACTED]> wrote:
+On Mon 23 Feb 2026, 12:13 [Local Resident B], <[REDACTED]> wrote:
 
 > Can I link in with you before I publish my board report to ensure I have
 > the most up to date information please? The next Board meeting is the 12th
@@ -473,7 +473,7 @@ On Mon 23 Feb 2026, 12:13 Ruth Brennan, <[REDACTED]> wrote:
 >
 > Kind regards,
 >
-> Ruth Brennan
+> [Local Resident B]
 >
 >
 > Principal
@@ -488,7 +488,7 @@ On Mon 23 Feb 2026, 12:13 Ruth Brennan, <[REDACTED]> wrote:
 >
 >
 >
-> On Mon, 23 Feb 2026 at 12:05, Brian Ward <brian.g.ward@gmail.com> wrote:
+> On Mon, 23 Feb 2026 at 12:05, Brian Ward <[REDACTED_EMAIL]> wrote:
 >
 >> Thank you Ruth. As I learn more I will share the information with you and
 >> our TDs.
@@ -497,7 +497,7 @@ On Mon 23 Feb 2026, 12:13 Ruth Brennan, <[REDACTED]> wrote:
 >>
 >> Brian
 >>
->> On Mon, 23 Feb 2026 at 11:57, Ruth Brennan <[REDACTED]>
+>> On Mon, 23 Feb 2026 at 11:57, [Local Resident B] <[REDACTED]>
 >> wrote:
 >>
 >>> Thank you for all the work you are doing on this Brian. I will raise it
@@ -505,7 +505,7 @@ On Mon 23 Feb 2026, 12:13 Ruth Brennan, <[REDACTED]> wrote:
 >>>
 >>> Kind regards,
 >>>
->>> Ruth Brennan
+>>> [Local Resident B]
 >>>
 >>>
 >>> Principal
@@ -520,7 +520,7 @@ On Mon 23 Feb 2026, 12:13 Ruth Brennan, <[REDACTED]> wrote:
 >>>
 >>>
 >>>
->>> On Mon, 23 Feb 2026 at 11:28, Brian Ward <brian.g.ward@gmail.com> wrote:
+>>> On Mon, 23 Feb 2026 at 11:28, Brian Ward <[REDACTED_EMAIL]> wrote:
 >>>
 >>>>
 >>>> Dear Deputy,
@@ -610,7 +610,7 @@ On Mon 23 Feb 2026, 12:13 Ruth Brennan, <[REDACTED]> wrote:
 ## Message 6 (ID: 19c961f7a54628ef)
 - **Date:** Wed, 25 Feb 2026 18:46:06 +0000
 - **From:** Shay Brennan <Shay.Brennan@oireachtas.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 Dear Brian,
@@ -641,7 +641,7 @@ Shay is a Designated Public Official under the Regulation of Lobbying Act 2015 w
 
 As your local TD, Shay may send you relevant information about our constituency and governmental matters from time to time. If you’d prefer not to receive these updates, you can easily unsubscribe at any time by clicking unsubscribe on the message or replying with “stop” to this email. For details on how your data is handled, please read the privacy policy <https://shaybrennan.ie/privacy/>
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Monday 23 February 2026 11:29
 Subject: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
@@ -695,7 +695,7 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 7 (ID: 19c9682dad0654f6)
 - **Date:** Wed, 25 Feb 2026 20:34:43 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** Shay Brennan <Shay.Brennan@oireachtas.ie>
 - **Subject:** Re: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
@@ -774,7 +774,7 @@ On Wed 25 Feb 2026, 18:46 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 >
 >
 >
-> *From:* Brian Ward <brian.g.ward@gmail.com>
+> *From:* Brian Ward <[REDACTED_EMAIL]>
 > *Sent:* Monday 23 February 2026 11:29
 > *Subject:* Sustained Failure of Bus Route 14 – Request for NTA Oversight
 >
@@ -859,8 +859,8 @@ On Wed 25 Feb 2026, 18:46 Shay Brennan, <Shay.Brennan@oireachtas.ie> wrote:
 
 ## Message 8 (ID: 19c96ffc9faa9260)
 - **Date:** Wed, 25 Feb 2026 22:51:11 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 Brian G Ward
@@ -869,7 +869,7 @@ Brian G Ward
 From: Shay Brennan <Shay.Brennan@oireachtas.ie>
 Date: Wed 25 Feb 2026, 18:46
 Subject: RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
-To: Brian Ward <brian.g.ward@gmail.com>
+To: Brian Ward <[REDACTED_EMAIL]>
 
 
 Dear Brian,
@@ -941,7 +941,7 @@ policy  <https://shaybrennan.ie/privacy/>
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Monday 23 February 2026 11:29
 *Subject:* Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
@@ -1025,7 +1025,7 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/
 ## Message 9 (ID: 19d62ab150237d8a)
 - **Date:** Mon, 6 Apr 2026 12:01:06 +0000
 - **From:** "Sinéad Gibney" <Sinead.Gibney@oireachtas.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 Hi Brian,
@@ -1040,11 +1040,11 @@ Constituency Manager
 Office of Sinéad Gibney TD
 Tel: [REDACTED]
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Monday 23 February 2026 11:29
 Subject: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
-You don't often get email from brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
+You don't often get email from [REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
 
 
 Dear Deputy,
@@ -1119,7 +1119,7 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 ## Message 10 (ID: 19dde8d454045df3)
 - **Date:** Thu, 30 Apr 2026 13:21:26 +0000
 - **From:** Shay Brennan <Shay.Brennan@oireachtas.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
 - **Subject:** RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 - **Attachments:** image001.jpg [image/jpeg, 188419B]
 
@@ -1160,7 +1160,7 @@ Shay
 
 From: Shay Brennan
 Sent: Wednesday 25 February 2026 18:46
-To: Brian Ward <brian.g.ward@gmail.com>
+To: Brian Ward <[REDACTED_EMAIL]>
 Subject: RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 Dear Brian,
@@ -1191,7 +1191,7 @@ Shay is a Designated Public Official under the Regulation of Lobbying Act 2015 w
 
 As your local TD, Shay may send you relevant information about our constituency and governmental matters from time to time. If you’d prefer not to receive these updates, you can easily unsubscribe at any time by clicking unsubscribe on the message or replying with “stop” to this email. For details on how your data is handled, please read the privacy policy <https://shaybrennan.ie/privacy/>
 
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Sent: Monday 23 February 2026 11:29
 Subject: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
@@ -1245,8 +1245,8 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 11 (ID: 19ddf5a5e92fac90)
 - **Date:** Thu, 30 Apr 2026 18:05:34 +0100
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image001.jpg [image/jpeg, 188419B]
 
@@ -1256,7 +1256,7 @@ Brian G Ward
 From: Shay Brennan <Shay.Brennan@oireachtas.ie>
 Date: Thu 30 Apr 2026, 14:21
 Subject: RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
-To: brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+To: [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 
 
 
@@ -1352,7 +1352,7 @@ Shay
 
 *From:* Shay Brennan
 *Sent:* Wednesday 25 February 2026 18:46
-*To:* Brian Ward <brian.g.ward@gmail.com>
+*To:* Brian Ward <[REDACTED_EMAIL]>
 *Subject:* RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 
@@ -1426,7 +1426,7 @@ policy  <https://shaybrennan.ie/privacy/>
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Monday 23 February 2026 11:29
 *Subject:* Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
@@ -1509,8 +1509,8 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/
 
 ## Message 12 (ID: 19ddf5a857fd9a51)
 - **Date:** Thu, 30 Apr 2026 18:05:43 +0100
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Ruth Brennan <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident B] <[REDACTED]>
 - **Subject:** Fwd: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 - **Attachments:** image001.jpg [image/jpeg, 188419B], image001.jpg [image/jpeg, 188419B]
 
@@ -1520,7 +1520,7 @@ Brian G Ward
 From: Shay Brennan <Shay.Brennan@oireachtas.ie>
 Date: Thu 30 Apr 2026, 14:21
 Subject: RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
-To: brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+To: [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 
 
 
@@ -1616,7 +1616,7 @@ Shay
 
 *From:* Shay Brennan
 *Sent:* Wednesday 25 February 2026 18:46
-*To:* Brian Ward <brian.g.ward@gmail.com>
+*To:* Brian Ward <[REDACTED_EMAIL]>
 *Subject:* RE: Sustained Failure of Bus Route 14 – Request for NTA Oversight
 
 
@@ -1690,7 +1690,7 @@ policy  <https://shaybrennan.ie/privacy/>
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Monday 23 February 2026 11:29
 *Subject:* Sustained Failure of Bus Route 14 – Request for NTA Oversight
 

@@ -4,4 +4,4 @@ This project follows the spirit of the Contributor Covenant: be respectful, assu
 good faith, focus on evidence, and do not harass or dox anyone — including officials
 named in the records. Personal data of private individuals must not be posted in
 issues or pull requests. Maintainers may remove content that breaches this and may
-block repeat offenders. Report concerns to brian.g.ward@gmail.com.
+block repeat offenders. Report concerns to [REDACTED_EMAIL].

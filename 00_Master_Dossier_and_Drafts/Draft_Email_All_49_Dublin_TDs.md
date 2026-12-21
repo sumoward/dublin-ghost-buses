@@ -26,7 +26,7 @@ In February 2026 (`FOI 2026-0042`), the NTA refused my request for TFI Live "gho
 
 #### 2. What the NTA Accidentally Leaked
 In February 2026 (`FOI 2026-0030`), the NTA inadvertently emailed me a draft Word document (`FOI2026-0030BrianGWard_ND Suggestions.docx`) containing its **unredacted internal staff email chain**. Those leaked emails revealed:
-- An NTA Director (**Bernard Higgins**) warning internally on 26 January that my ghost-bus query *"will [turn up records]"*—nine days before the NTA formally told me zero records existed.
+- An NTA Director (**[NTA Official]**) warning internally on 26 January that my ghost-bus query *"will [turn up records]"*—nine days before the NTA formally told me zero records existed.
 - Another officer noting internally that peak-hour Route 14 data could be pulled *"easily enough from DMS"*—shortly before peak time-band data was refused as unavailable, even though the NTA later extracted half-hourly AM peak runtimes (`07:00`–`09:30`) across the entire network for `FOI 2026-0060`.
 
 #### 3. Metrics Designed to Flatter the Operator & Regulator (Across Every Dublin Corridor)
@@ -69,5 +69,5 @@ Yours sincerely,
 
 **Brian G. Ward**
 Ballinteer, Dublin 16
-Email: brian.g.ward@gmail.com
+Email: [REDACTED_EMAIL]
 Phone: [Add your mobile number]

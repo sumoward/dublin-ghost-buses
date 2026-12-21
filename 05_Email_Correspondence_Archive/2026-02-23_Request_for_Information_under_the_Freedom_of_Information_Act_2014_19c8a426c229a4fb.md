@@ -2,7 +2,7 @@
 
 ## Message 1 (ID: 19c8a4515e0ece7e)
 - **Date:** Mon, 23 Feb 2026 11:31:48 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** foi@nationaltransport.ie
 - **Subject:** Request for Information under the Freedom of Information Act 2014
 - **Attachments:** Q3-2023-to-Q2-2025-Dublin-Bus-Punctuality-Report-Route-by-Route.pdf [application/pdf, 760922B], Q3-2023-to-Q2-2025-Dublin-Bus-Performance-Report-Reliability.pdf [application/pdf, 694421B]

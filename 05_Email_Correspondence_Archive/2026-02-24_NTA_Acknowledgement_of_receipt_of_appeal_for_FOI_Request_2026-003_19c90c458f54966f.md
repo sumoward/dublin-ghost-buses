@@ -3,7 +3,7 @@
 ## Message 1 (ID: 19c90c458f54966f)
 - **Date:** Tue, 24 Feb 2026 17:48:17 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** NTA: Acknowledgement of receipt of appeal for FOI Request 2026-0030
 - **Attachments:** image020.png [image/png, 36044B], image021.png [image/png, 279B], image022.png [image/png, 8061B], image023.png [image/png, 58223B], image024.jpg [image/jpeg, 4362B], image025.jpg [image/jpeg, 3658B], image026.jpg [image/jpeg, 5944B], image027.png [image/png, 10786B], image028.png [image/png, 179B], image029.png [image/png, 710B], image030.png [image/png, 2610B], image031.png [image/png, 180B], image032.png [image/png, 1689B], image033.png [image/png, 1619B], image034.png [image/png, 1492B], image035.png [image/png, 10811B], image036.png [image/png, 2615B], image037.png [image/png, 1691B], image038.png [image/png, 1611B], image039.png [image/png, 1488B]
@@ -37,7 +37,7 @@ If an application for review’ is made by you and accepted, the Information Com
 
 Yours sincerely,
 
-Neil Doherty
+[NTA Official]
 FOI Unit
 
 
@@ -45,7 +45,7 @@ FOI Unit
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Monday 23 February 2026 16:02
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject: Re: EFT Payment Option - FOI 2026-0030
@@ -87,7 +87,7 @@ Neil
 [cid:image020.png@01DCA5B5.BFE56DE0]
 
 
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Sent: Monday 23 February 2026 12:03
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>
 Subject: Re: New FOI 2026-0030
@@ -111,7 +111,7 @@ Yours sincerely,
 
 Brian Ward
 
-On Thu, 19 Feb 2026 at 14:06, Brendan Meskell <Brendan.Meskell@nationaltransport.ie<mailto:Brendan.Meskell@nationaltransport.ie>> wrote:
+On Thu, 19 Feb 2026 at 14:06, [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>> wrote:
 
 Dear Mr. Ward,
 
@@ -138,12 +138,12 @@ Breandán Meskell
 [cid:image022.png@01DCA5B5.BFE56DE0]
 Breandán Meskell
 Public Transport Contracts Support Engineer
-brendan.meskell@nationaltransport.ie<mailto:brendan.meskell@nationaltransport.ie>
+[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 National Transport Authority | Údaras Náisiúnta Iompair
 
 A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 
-E: brendan.meskell@nationaltransport.ie<mailto:brendan.meskell@nationaltransport.ie>
+E: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 
 W: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 
@@ -157,9 +157,9 @@ In accordance with NTA’s Right to Disconnect policy, if you are receiving this
 
 
 ________________________________
-From: Caolan Convie <Caolan.Convie@nationaltransport.ie<mailto:Caolan.Convie@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: Monday, February 09, 2026 10:03
-To: Brendan Meskell <Brendan.Meskell@nationaltransport.ie<mailto:Brendan.Meskell@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: FW: New FOI 2026-0030
 
 
@@ -174,9 +174,9 @@ Caolan
 
 
 
-From: Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: 06 February 2026 16:58
-To: Tim Hall <Tim.Hall@nationaltransport.ie<mailto:Tim.Hall@nationaltransport.ie>>; Caolan Convie <Caolan.Convie@nationaltransport.ie<mailto:Caolan.Convie@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: RE: New FOI 2026-0030
 
 
@@ -201,10 +201,10 @@ Diarmuid
 
 
 
-From: Tim Hall <Tim.Hall@nationaltransport.ie<mailto:Tim.Hall@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: Friday 6 February 2026 12:06
-To: Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>
-Cc: Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: RE: New FOI 2026-0030
 
 
@@ -217,7 +217,7 @@ T
 
 
 
-Tim Hall
+[NTA Official]
 
  Senior Public Transport Contracts Manager
 
@@ -233,7 +233,7 @@ A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 
 M: [REDACTED]
 
-E: tim.hall@nationaltransport.ie<mailto:tim.hall@nationaltransport.ie>
+E: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 
 W: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 
@@ -245,10 +245,10 @@ of normal working hours, I do not expect a response or action outside of your ow
 
 
 
-From: Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: Friday 6 February 2026 11:59
-To: Tim Hall <Tim.Hall@nationaltransport.ie<mailto:Tim.Hall@nationaltransport.ie>>
-Cc: Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: FW: New FOI 2026-0030
 
 
@@ -265,7 +265,7 @@ Ger
 
 [cid:image026.jpg@01DCA5B5.BFE56DE0]
 
-Ger Regan (he/him/his)
+[NTA Official] (he/him/his)
 
 Head of Public Transport Contracts
 
@@ -275,7 +275,7 @@ National Transport Authority | Údarás Náisiúnta Iompair
 
 A: Haymarket House,  Smithfield, Dublin 7 D07 CF98
 
-E: ger.regan@nationaltransport.ie<mailto:ger.regan@nationaltransport.ie>
+E: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 W: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 
 T: +353 (0)1 879 8300 DD: +353 (0)1 881 5562
@@ -286,22 +286,22 @@ In accordance with NTAâ€™s Right to Disconnect policy, if you are receiving
 
 
 
-From: Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: Friday 6 February 2026 11:37
-To: Barry Dorgan <barry.dorgan@nationaltransport.ie<mailto:barry.dorgan@nationaltransport.ie>>; Neil Doherty <Neil.Doherty@nationaltransport.ie<mailto:Neil.Doherty@nationaltransport.ie>>; Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; Richard Kelly <Richard.Kelly@nationaltransport.ie<mailto:Richard.Kelly@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: RE: New FOI 2026-0030
 
 
 
-Thanks Barry – didn’t pick up it had been separated. @Ger Regan<mailto:Ger.Regan@nationaltransport.ie> can you pick a DM?
+Thanks Barry – didn’t pick up it had been separated. @[NTA Official]<mailto:[NTA Staff Email Redacted]> can you pick a DM?
 
 
 
-From: Barry Dorgan <barry.dorgan@nationaltransport.ie<mailto:barry.dorgan@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: 06 February 2026 11:13
-To: Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>; Neil Doherty <Neil.Doherty@nationaltransport.ie<mailto:Neil.Doherty@nationaltransport.ie>>; Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; Richard Kelly <Richard.Kelly@nationaltransport.ie<mailto:Richard.Kelly@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: RE: New FOI 2026-0030
 
 
@@ -319,16 +319,16 @@ Kind Regards
 Barry
 
 ______________________________
-Barry Dorgan
+[NTA Official]
 
 Head of Transport Technology Systems
 
 
 
-From: Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: Friday 6 February 2026 11:05
-To: Neil Doherty <Neil.Doherty@nationaltransport.ie<mailto:Neil.Doherty@nationaltransport.ie>>; Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>; Barry Dorgan <barry.dorgan@nationaltransport.ie<mailto:barry.dorgan@nationaltransport.ie>>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; Richard Kelly <Richard.Kelly@nationaltransport.ie<mailto:Richard.Kelly@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: RE: New FOI 2026-0030
 
 
@@ -348,10 +348,10 @@ Jeremy
 
 
 
-From: Neil Doherty <Neil.Doherty@nationaltransport.ie<mailto:Neil.Doherty@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: 04 February 2026 16:50
-To: Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>; Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; Richard Kelly <Richard.Kelly@nationaltransport.ie<mailto:Richard.Kelly@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: RE: New FOI 2026-0030
 
 
@@ -380,8 +380,8 @@ Neil
 
 From: Freedom of Information NTA
 Sent: Thursday 29 January 2026 10:46
-To: Bernard Higgins <Bernard.Higgins@nationaltransport.ie<mailto:Bernard.Higgins@nationaltransport.ie>>; Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>; Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; Richard Kelly <Richard.Kelly@nationaltransport.ie<mailto:Richard.Kelly@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: RE: New FOI 2026-0030
 
 
@@ -407,9 +407,9 @@ Neil
 
 
 
-From: Bernard Higgins <Bernard.Higgins@nationaltransport.ie<mailto:Bernard.Higgins@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: Monday 26 January 2026 11:46
-To: Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>; Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>
 Subject: RE: New FOI 2026-0030
 
@@ -423,7 +423,7 @@ Fair point Jeremy… if you take one… I will ask Barry to take two and three. 
 
 
 
-[cid:image027.png@01DCA5B5.BFE56DE0]Bernard Higgins (He/Him/His)
+[cid:image027.png@01DCA5B5.BFE56DE0][NTA Official] (He/Him/His)
 
 Director of Transport Technology
 
@@ -435,7 +435,7 @@ A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 
 [cid:image029.png@01DCA5B5.BFE56DE0][cid:image030.png@01DCA5B5.BFE56DE0]M:+353 (85) 8722 843
 
-E: bernard.higgins@nationaltransport.ie<mailto:bernard.higgins@nationaltransport.ie>
+E: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 
 W: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 
@@ -455,22 +455,22 @@ working hours, I do not expect a response or action outside of your own working 
 
 
 
-From: Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: Friday 23 January 2026 17:30
-To: Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>; Bernard Higgins <Bernard.Higgins@nationaltransport.ie<mailto:Bernard.Higgins@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>
 Subject: RE: New FOI 2026-0030
 
 
 
-We could answer part (1) I think – @Bernard Higgins<mailto:Bernard.Higgins@nationaltransport.ie> I think your team would need to answer the other two parts of this FOI. Diarmuid’s team could pull out data for part (1) easily enough from DMS I’d imagine but records from (2) and (3) won’t be with us…
+We could answer part (1) I think – @[NTA Official]<mailto:[NTA Staff Email Redacted]> I think your team would need to answer the other two parts of this FOI. Diarmuid’s team could pull out data for part (1) easily enough from DMS I’d imagine but records from (2) and (3) won’t be with us…
 
 
 
 From: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>
 Sent: 23 January 2026 16:20
-To: Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>; Donal Brennan <Donal.Brennan@nationaltransport.ie<mailto:Donal.Brennan@nationaltransport.ie>>; Tim Hall <Tim.Hall@nationaltransport.ie<mailto:Tim.Hall@nationaltransport.ie>>; Philip Lawlor <Philip.Lawlor@nationaltransport.ie<mailto:Philip.Lawlor@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: New FOI 2026-0030
 
 
@@ -493,10 +493,10 @@ Neil
 
 
 
-From: Bernard Higgins <Bernard.Higgins@nationaltransport.ie<mailto:Bernard.Higgins@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Sent: Friday 23 January 2026 15:49
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>
-Cc: Derek Malone <Derek.Malone@nationaltransport.ie<mailto:Derek.Malone@nationaltransport.ie>>
+Cc: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: RE: New FOI 2026-0030
 
 
@@ -511,7 +511,7 @@ This should go to PTS. Any problems come back to me.
 
 
 
-[cid:image035.png@01DCA5B5.BFE56DE0]Bernard Higgins (He/Him/His)
+[cid:image035.png@01DCA5B5.BFE56DE0][NTA Official] (He/Him/His)
 
 Director of Transport Technology
 
@@ -523,7 +523,7 @@ A: Haymarket House, Smithfield, Dublin 7, D07 CF98
 
 [cid:image029.png@01DCA5B5.BFE56DE0][cid:image036.png@01DCA5B5.BFE56DE0]M:+353 (85) 8722 843
 
-E: bernard.higgins@nationaltransport.ie<mailto:bernard.higgins@nationaltransport.ie>
+E: [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>
 
 W: www.nationaltransport.ie<http://www.nationaltransport.ie/>
 
@@ -545,8 +545,8 @@ working hours, I do not expect a response or action outside of your own working 
 
 From: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>
 Sent: Thursday 22 January 2026 13:15
-To: Bernard Higgins <Bernard.Higgins@nationaltransport.ie<mailto:Bernard.Higgins@nationaltransport.ie>>
-Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; Derek Malone <Derek.Malone@nationaltransport.ie<mailto:Derek.Malone@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
+Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Subject: New FOI 2026-0030
 
 
@@ -602,7 +602,7 @@ Thursday 5 February 2026
 
 FOI Unit Comments
 
-Decision-maker is invited to discuss any matters that they may consider to be appropriate to this request. I note that this request was contained in correspondence sent to Hugh Creegan and Derek Malone. Hugh suggested that Transport Technology appoint a decision-maker and the DM can get the relevant information from PTS.
+Decision-maker is invited to discuss any matters that they may consider to be appropriate to this request. I note that this request was contained in correspondence sent to [NTA Official] and [NTA Official]. Hugh suggested that Transport Technology appoint a decision-maker and the DM can get the relevant information from PTS.
 
 
 
@@ -622,15 +622,15 @@ Neil
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <Info@nationaltransport.ie<mailto:Info@nationaltransport.ie>>; Hugh Creegan <Hugh.Creegan@nationaltransport.ie<mailto:Hugh.Creegan@nationaltransport.ie>>; Derek Malone <Derek.Malone@nationaltransport.ie<mailto:Derek.Malone@nationaltransport.ie>>
+To: Info <Info@nationaltransport.ie<mailto:Info@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie<mailto:shay.brennan@oireachtas.ie>>; sinead.gibney@oireachtas.ie<mailto:sinead.gibney@oireachtas.ie>; maeve.oconnell@oireachtas.ie<mailto:maeve.oconnell@oireachtas.ie>; Neale Richmond <neale.richmond@oireachtas.ie<mailto:neale.richmond@oireachtas.ie>>; Ballinteer Educate Together National School <info@ballinteeretns.ie<mailto:info@ballinteeretns.ie>>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 
 
-You don't often get email from brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
+You don't often get email from [REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
 
 CAUTION: This email originated from outside of the organization. Do not click links or open attachments unless you recognize the sender and know the content is safe.
 

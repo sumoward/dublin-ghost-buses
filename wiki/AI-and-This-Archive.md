@@ -64,4 +64,4 @@ This page exists because the archive asks the NTA for honest reporting, and
 holds itself to the same standard. Where a figure rests on a schedule rather
 than the underlying record (the 6,656 ghost-bus cases, pending the FOI
 2026-0076 bundle), the wiki says so. Where AI drafted text, a human approved
-it. Corrections are welcome via repo issues or brian.g.ward@gmail.com.
+it. Corrections are welcome via repo issues or [REDACTED_EMAIL].

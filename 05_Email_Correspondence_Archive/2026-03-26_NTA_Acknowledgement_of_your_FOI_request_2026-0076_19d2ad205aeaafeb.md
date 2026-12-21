@@ -3,8 +3,8 @@
 ## Message 1 (ID: 19d2ad205aeaafeb)
 - **Date:** Thu, 26 Mar 2026 15:44:56 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
-- **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>, Barry Dorgan <barry.dorgan@nationaltransport.ie>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
+- **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>, [NTA Official] <[NTA Staff Email Redacted]>
 - **Subject:** NTA: Acknowledgement of your FOI request 2026-0076
 - **Attachments:** image001.png [image/png, 36044B]
 
@@ -17,7 +17,7 @@ I refer to your new FOI request 2026-0076 under the Freedom of Information Act 2
 “Records—regardless of the specific terminology used—concerning the performance and accuracy of the TFI Live application. This includes:
 [1.] Performance Metrics: Internal reports, emails, dashboards, or audits regarding the accuracy of Predicted Arrival Times (RTPI) versus actual vehicle arrivals.
 [2.] System Failures: Correspondence regarding "cancellation signal" failures or "AVL" (Automated Vehicle Location) synchronization issues that result in scheduled times being displayed for non-existent services.
-[3.] Internal Discussion: All notes and communications regarding the processing of FOI 2026-0042 and FOI 2026-0030, including the full email thread involving Bernard Higgins.
+[3.] Internal Discussion: All notes and communications regarding the processing of FOI 2026-0042 and FOI 2026-0030, including the full email thread involving [NTA Official].
 [4.] Operator Compliance & Accountability: Records of communications with Dublin Bus or other operators regarding their failure to "cancel the bus off the system" in a timely manner, and any penalties or performance notices issued as a result of these data failures.
 [5.] User Feedback & Impact Reports: Aggregated reports or internal summaries of passenger complaints specifically related to "missing buses" or the discrepancy between the app's countdown and actual service delivery.
 [6.] Future System Enhancements: Documentation, project roadmaps, or "Change Requests" (CRs) related to the TFI Live app's technical roadmap for 2026–2027. Specifically, I am seeking records discussing:
@@ -25,7 +25,7 @@ I refer to your new FOI request 2026-0076 under the Freedom of Information Act 2
 • Upgrades to the AVL API or central server to automate the cancellation of services that have not triggered GPS updates.
 • Any planned "Data Quality" initiatives intended to resolve the issues described by the NTA as "the problem [lying] with the data that it is being sent".”
 
-The Decision Maker handling your FOI request is Barry Dorgan who may be contacted at barry.dorgan@nationaltransport.ie<mailto:barry.dorgan@nationaltransport.ie> should you have any questions or concerns relating to your request.
+The Decision Maker handling your FOI request is [NTA Official] who may be contacted at [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]> should you have any questions or concerns relating to your request.
 A final decision on your request would normally be sent to you within 4 weeks, where a week is defined as 5 working days excluding the weekend and public holidays. Due to the NTA’s office being closed on Friday 3 April 2026 and Monday 6 April 2026 for Easter, this means that you can expect a decision letter to issue not later than Monday 20 April 2026.
 
 There are some limited situations under the FOI Act which could mean that the period for a final decision may be longer than this 4-week period. If this occurs in the case of your request, you will be advised promptly in writing setting out the reason and the new decision date.
@@ -38,7 +38,7 @@ Please do not hesitate to contact me if you have any queries in respect of this 
 
 Yours sincerely,
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -46,7 +46,7 @@ Senior Public Affairs Officer
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Thursday 19 March 2026 12:21
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject: Request for Internal Review – FOI 2026-0042
@@ -59,13 +59,13 @@ Dear FOI Unit,
 
 
 
-I am writing to seek an internal review of the decision made by Barry Dorgan on 4 February 2026 regarding FOI request 2026-0042 (attached). My request for review is based on the belief that the refusal under Section 15(1)(a)—on the grounds that the records do not exist—is incorrect and contradicts internal NTA communications.
+I am writing to seek an internal review of the decision made by [NTA Official] on 4 February 2026 regarding FOI request 2026-0042 (attached). My request for review is based on the belief that the refusal under Section 15(1)(a)—on the grounds that the records do not exist—is incorrect and contradicts internal NTA communications.
 
 
 
 1. Disparity Between Internal and External Communications
 
-In the formal decision, the NTA stated it "does not have any reports or internal correspondence" regarding defects or "ghost bus" occurrences. However, I wish to highlight a direct contradiction in an internal email from Bernard Higgins dated Monday, 26 January 2026 (Ref: FOI 2026-0030) .
+In the formal decision, the NTA stated it "does not have any reports or internal correspondence" regarding defects or "ghost bus" occurrences. However, I wish to highlight a direct contradiction in an internal email from [NTA Official] dated Monday, 26 January 2026 (Ref: FOI 2026-0030) .
 
 
 
@@ -73,11 +73,11 @@ In the formal decision, the NTA stated it "does not have any reports or internal
 
 
 
-From: Bernard Higgins <Bernard.Higgins@nationaltransport.ie<mailto:Bernard.Higgins@nationaltransport.ie>>
+From: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 
 Sent: Monday 26 January 2026 11:46
 
-To: Jeremy Ryan <jeremy.ryan@nationaltransport.ie<mailto:jeremy.ryan@nationaltransport.ie>>; Ger Regan <Ger.Regan@nationaltransport.ie<mailto:Ger.Regan@nationaltransport.ie>>; Diarmuid Bailey <Diarmuid.Bailey@nationaltransport.ie<mailto:Diarmuid.Bailey@nationaltransport.ie>>
+To: [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 
 Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie<mailto:FreedomofInformation.NTA@nationaltransport.ie>>
 
@@ -99,7 +99,7 @@ There is a clear disparity between Mr. Higgins’ assessment that records exist 
 
 
 
-Bernard Higgins be specifically followed up with to identify the information he believed would be revealed by "Item two" .
+[NTA Official] be specifically followed up with to identify the information he believed would be revealed by "Item two" .
 
 If Mr. Higgins’ professional opinion has changed since January 26, the NTA provides a detailed explanation of the new information or evidence that caused this change in position.
 
@@ -129,7 +129,7 @@ System Failures: Correspondence regarding "cancellation signal" failures or "AVL
 
 
 
-Internal Discussion: All notes and communications regarding the processing of FOI 2026-0042 and FOI 2026-0030, including the full email thread involving Bernard Higgins.
+Internal Discussion: All notes and communications regarding the processing of FOI 2026-0042 and FOI 2026-0030, including the full email thread involving [NTA Official].
 
 
 
@@ -167,7 +167,7 @@ The information in this email is confidential and may be legally privileged. It 
 
 ## Message 2 (ID: 19d2b957e3a33e8f)
 - **Date:** Thu, 26 Mar 2026 19:18:30 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** "Ward, Brian" <[REDACTED]>
 - **Subject:** Fwd: NTA: Acknowledgement of your FOI request 2026-0076
 - **Attachments:** image001.png [image/png, 36044B], image001.png [image/png, 36044B]
@@ -179,10 +179,10 @@ From: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 Date: Thu 26 Mar 2026, 15:45
 Subject: NTA: Acknowledgement of your FOI request 2026-0076
-To: Brian Ward <brian.g.ward@gmail.com>
+To: Brian Ward <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <
-FreedomofInformation.NTA@nationaltransport.ie>, Barry Dorgan <
-barry.dorgan@nationaltransport.ie>
+FreedomofInformation.NTA@nationaltransport.ie>, [NTA Official] <
+[NTA Staff Email Redacted]>
 
 
 *Re: Acknowledgement of your FOI request 2026-0076*
@@ -212,7 +212,7 @@ result in scheduled times being displayed for non-existent services.*
 
 *[3.] Internal Discussion: All notes and communications regarding the
 processing of FOI 2026-0042 and FOI 2026-0030, including the full email
-thread involving Bernard Higgins.*
+thread involving [NTA Official].*
 
 *[4.] Operator Compliance & Accountability: Records of communications with
 Dublin Bus or other operators regarding their failure to "cancel the bus
@@ -239,8 +239,8 @@ sent".”*
 
 
 
-The Decision Maker handling your FOI request is Barry Dorgan who may be
-contacted at barry.dorgan@nationaltransport.ie should you have any
+The Decision Maker handling your FOI request is [NTA Official] who may be
+contacted at [NTA Staff Email Redacted] should you have any
 questions or concerns relating to your request.
 
 A final decision on your request would normally be sent to you within 4
@@ -290,7 +290,7 @@ Yours sincerely,
 
 
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -303,7 +303,7 @@ Senior Public Affairs Officer
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Thursday 19 March 2026 12:21
 *To:* Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
@@ -322,8 +322,7 @@ the content is safe.
 Dear FOI Unit,
 
 
-I am writing to seek an internal review of the decision made by Barry
-Dorgan on 4 February 2026 regarding FOI request 2026-0042 (attached). My
+I am writing to seek an internal review of the decision made by [NTA Official] on 4 February 2026 regarding FOI request 2026-0042 (attached). My
 request for review is based on the belief that the refusal under Section
 15(1)(a)—on the grounds that the records do not exist—is incorrect and
 contradicts internal NTA communications.
@@ -334,22 +333,21 @@ contradicts internal NTA communications.
 In the formal decision, the NTA stated it "does not have any reports or
 internal correspondence" regarding defects or "ghost bus" occurrences.
 However, I wish to highlight a direct contradiction in an internal email
-from Bernard Higgins dated Monday, 26 January 2026 (Ref: FOI 2026-0030) .
+from [NTA Official] dated Monday, 26 January 2026 (Ref: FOI 2026-0030) .
 
 
 ------email text—----
 
 
-*From: Bernard Higgins <Bernard.Higgins@nationaltransport.ie
-<Bernard.Higgins@nationaltransport.ie>>*
+*From: [NTA Official] <[NTA Staff Email Redacted]
+<[NTA Staff Email Redacted]>>*
 
 *Sent: Monday 26 January 2026 11:46*
 
-*To: Jeremy Ryan <jeremy.ryan@nationaltransport.ie
-<jeremy.ryan@nationaltransport.ie>>; Ger Regan
-<Ger.Regan@nationaltransport.ie <Ger.Regan@nationaltransport.ie>>; Diarmuid
-Bailey <Diarmuid.Bailey@nationaltransport.ie
-<Diarmuid.Bailey@nationaltransport.ie>>*
+*To: [NTA Official] <[NTA Staff Email Redacted]
+<[NTA Staff Email Redacted]>>; [NTA Official]
+<[NTA Staff Email Redacted] <[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]
+<[NTA Staff Email Redacted]>>*
 
 *Cc: Freedom of Information NTA
 <FreedomofInformation.NTA@nationaltransport.ie
@@ -374,7 +372,7 @@ request that:
 
 
 
-Bernard Higgins be specifically followed up with to identify the
+[NTA Official] be specifically followed up with to identify the
 information he believed would be revealed by "Item two" .
 
 If Mr. Higgins’ professional opinion has changed since January 26, the NTA
@@ -420,7 +418,7 @@ scheduled times being displayed for non-existent services.
 
 *Internal Discussion:* All notes and communications regarding the
 processing of FOI 2026-0042 and FOI 2026-0030, including the full email
-thread involving Bernard Higgins.
+thread involving [NTA Official].
 
 
 *Operator Compliance & Accountability:* Records of communications with

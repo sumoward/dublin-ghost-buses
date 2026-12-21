@@ -3,7 +3,7 @@
 ## Message 1 (ID: 19d0bfa01615d9f3)
 - **Date:** Fri, 20 Mar 2026 16:00:22 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** NTA: Request for Internal Review – FOI 2026-0042
 - **Attachments:** image001.png [image/png, 36044B]
@@ -45,7 +45,7 @@ The information in this email is confidential and may be legally privileged. It 
 
 ## Message 2 (ID: 19d2b94d4a5986e7)
 - **Date:** Thu, 26 Mar 2026 19:17:46 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** "Ward, Brian" <[REDACTED]>
 - **Subject:** Fwd: NTA: Request for Internal Review – FOI 2026-0042
 - **Attachments:** image001.png [image/png, 36044B], image001.png [image/png, 36044B]
@@ -57,7 +57,7 @@ From: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 Date: Fri 20 Mar 2026, 16:00
 Subject: NTA: Request for Internal Review – FOI 2026-0042
-To: Brian Ward <brian.g.ward@gmail.com>
+To: Brian Ward <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 
@@ -134,7 +134,7 @@ notice, available at https://www.nationaltransport.ie/privacy-statement/
 
 ## Message 3 (ID: 19d33b443d495e81)
 - **Date:** Sat, 28 Mar 2026 09:09:04 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** "Ward, Brian" <[REDACTED]>
 - **Subject:** Re: NTA: Request for Internal Review – FOI 2026-0042
 - **Attachments:** image001.png [image/png, 36044B], image001.png [image/png, 36044B]
@@ -143,7 +143,7 @@ That fee has been paid.
 
 Brian G Ward
 
-On Thu 26 Mar 2026, 19:17 Brian Ward, <brian.g.ward@gmail.com> wrote:
+On Thu 26 Mar 2026, 19:17 Brian Ward, <[REDACTED_EMAIL]> wrote:
 
 >
 >
@@ -154,7 +154,7 @@ On Thu 26 Mar 2026, 19:17 Brian Ward, <brian.g.ward@gmail.com> wrote:
 > FreedomofInformation.NTA@nationaltransport.ie>
 > Date: Fri 20 Mar 2026, 16:00
 > Subject: NTA: Request for Internal Review – FOI 2026-0042
-> To: Brian Ward <brian.g.ward@gmail.com>
+> To: Brian Ward <[REDACTED_EMAIL]>
 > Cc: Freedom of Information NTA <
 > FreedomofInformation.NTA@nationaltransport.ie>
 >
@@ -233,7 +233,7 @@ On Thu 26 Mar 2026, 19:17 Brian Ward, <brian.g.ward@gmail.com> wrote:
 ## Message 4 (ID: 19d3f7304b930a4c)
 - **Date:** Mon, 30 Mar 2026 15:53:11 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** NTA: Request for Internal Review – FOI 2026-0042
 - **Attachments:** image001.png [image/png, 36044B]
@@ -254,7 +254,7 @@ Neil
 
 From: Freedom of Information NTA
 Sent: Friday 20 March 2026 16:00
-To: 'Brian Ward' <brian.g.ward@gmail.com>
+To: 'Brian Ward' <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject: NTA: Request for Internal Review – FOI 2026-0042
 
@@ -295,7 +295,7 @@ The information in this email is confidential and may be legally privileged. It 
 
 ## Message 5 (ID: 19d3f8a06024d514)
 - **Date:** Mon, 30 Mar 2026 17:18:22 +0100
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** Re: NTA: Request for Internal Review – FOI 2026-0042
 - **Attachments:** image001.png [image/png, 36044B], image001.png [image/png, 36044B]
@@ -341,7 +341,7 @@ FreedomofInformation.NTA@nationaltransport.ie> wrote:
 >
 > *From:* Freedom of Information NTA
 > *Sent:* Friday 20 March 2026 16:00
-> *To:* 'Brian Ward' <brian.g.ward@gmail.com>
+> *To:* 'Brian Ward' <[REDACTED_EMAIL]>
 > *Cc:* Freedom of Information NTA <
 > FreedomofInformation.NTA@nationaltransport.ie>
 > *Subject:* NTA: Request for Internal Review – FOI 2026-0042

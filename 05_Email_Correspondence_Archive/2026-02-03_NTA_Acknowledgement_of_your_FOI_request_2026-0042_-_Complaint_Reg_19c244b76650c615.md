@@ -3,8 +3,8 @@
 ## Message 1 (ID: 19c244b76650c615)
 - **Date:** Tue, 3 Feb 2026 16:17:26 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
-- **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>, Barry Dorgan <barry.dorgan@nationaltransport.ie>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
+- **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>, [NTA Official] <[NTA Staff Email Redacted]>
 - **Subject:** NTA: Acknowledgement of your FOI request 2026-0042 - Complaint Regarding Route 14 Bus Service: Ballinteer Area
 - **Attachments:** image001.png [image/png, 36044B]
 
@@ -21,7 +21,7 @@ I refer to your FOI request under the Freedom of Information Act 2014 for record
 
 A separate acknowledgement will issue for FOI 2026-0030 which seeks: "[1.] All data concerning the reliability and frequency of the Route 14 bus service over the past year, with particular attention to "lost kilometres" or cancelled services during the time periods 07:30-09:00 and 15:00-17:00."
 
-The Decision Maker handling this FOI request is Barry Dorgan who may be contacted at barry.dorgan@nationaltransport.ie<mailto:barry.dorgan@nationaltransport.ie> should you have any questions or concerns relating to your request.
+The Decision Maker handling this FOI request is [NTA Official] who may be contacted at [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]> should you have any questions or concerns relating to your request.
 A final decision on your request would normally be sent to you within 4 weeks, where a week is defined as 5 working days excluding the weekend and public holidays. Due to the St Brigid's Day Public Holiday on Monday 2 February 2026, this means that you can expect a decision letter to issue not later than Thursday 19 February 2026.
 
 There are some limited situations under the FOI Act which could mean that the period for a final decision may be longer than this 4-week period. If this occurs in the case of your request, you will be advised promptly in writing setting out the reason and the new decision date.
@@ -34,20 +34,20 @@ Please do not hesitate to contact me if you have any queries in respect of this 
 
 Yours sincerely,
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
 [cid:image001.png@01DC9528.95468710]
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <Info@nationaltransport.ie>; Hugh Creegan <Hugh.Creegan@nationaltransport.ie>; Derek Malone <Derek.Malone@nationaltransport.ie>
+To: Info <Info@nationaltransport.ie>; [NTA Official] <[NTA Staff Email Redacted]>; [NTA Official] <[NTA Staff Email Redacted]>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie>; sinead.gibney@oireachtas.ie; maeve.oconnell@oireachtas.ie; Neale Richmond <neale.richmond@oireachtas.ie>; Ballinteer Educate Together National School <info@ballinteeretns.ie>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
-You don't often get email from brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
+You don't often get email from [REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
 CAUTION: This email originated from outside of the organization. Do not click links or open attachments unless you recognize the sender and know the content is safe.
 
 

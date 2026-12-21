@@ -2,7 +2,7 @@
 
 ## Message 1 (ID: 19c8a5873ac86a37)
 - **Date:** Mon, 23 Feb 2026 11:52:58 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** info@oic.ie
 - **Subject:** Misuse of Section 30(1)(a) and Administrative Barriers to Review by the NTA
 - **Attachments:** FOI2026-0030BrianGWard_ND Suggestions.docx [application/vnd.openxmlformats-officedocument.wordprocessingml.document, 294599B]
@@ -65,7 +65,7 @@ Brian G Ward
 ## Message 2 (ID: 19c8a6a5d1bf6e83)
 - **Date:** Mon, 23 Feb 2026 12:12:31 +0000
 - **From:** OIC Info Mailbox <info@oic.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** RE: Misuse of Section 30(1)(a) and Administrative Barriers to Review by the NTA
 
 Dear Mr Ward
@@ -81,7 +81,7 @@ Kind Regards
 Anne Greenalgh
 Office of the Information Commissioner
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Monday 23 February 2026 11:53
 To: OIC Info Mailbox <info@oic.ie>
 Subject: Misuse of Section 30(1)(a) and Administrative Barriers to Review by the NTA
@@ -110,7 +110,7 @@ Brian G Ward
 
 ## Message 3 (ID: 19c8b34bd2552cac)
 - **Date:** Mon, 23 Feb 2026 15:53:34 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** OIC Info Mailbox <info@oic.ie>
 - **Subject:** Re: Misuse of Section 30(1)(a) and Administrative Barriers to Review by the NTA
 
@@ -153,7 +153,7 @@ On Mon 23 Feb 2026, 12:12 OIC Info Mailbox, <info@oic.ie> wrote:
 >
 >
 >
-> *From:* Brian Ward <brian.g.ward@gmail.com>
+> *From:* Brian Ward <[REDACTED_EMAIL]>
 > *Sent:* Monday 23 February 2026 11:53
 > *To:* OIC Info Mailbox <info@oic.ie>
 > *Subject:* Misuse of Section 30(1)(a) and Administrative Barriers to

@@ -2,8 +2,8 @@
 
 ## Message 1 (ID: 19d9c4704dc76ed1)
 - **Date:** Fri, 17 Apr 2026 16:29:46 +0000
-- **From:** Barry Dorgan <barry.dorgan@nationaltransport.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** [NTA Official] <[NTA Staff Email Redacted]>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 - **Subject:** Decision in respect of FOI request 2026-0076
 - **Attachments:** Decision Letter FOI 2026-0076.pdf [application/pdf, 420617B], Schedule of Records - FOI 2026-0076.pdf [application/pdf, 254171B]
@@ -28,7 +28,7 @@ Expires
 Kind Regards
 Barry
 ______________________________
-Barry Dorgan
+[NTA Official]
 Head of Transport Technology Systems
 
 [https://www.transportforireland.ie/email/images/footer_r1_c1.png]<https://www.transportforireland.ie/available-apps/>
@@ -46,7 +46,7 @@ The information in this email is confidential and may be legally privileged. It 
 
 ## Message 2 (ID: 19dc5e6aa0666f49)
 - **Date:** Sat, 25 Apr 2026 19:28:41 +0100
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** "Ward, Brian" <[REDACTED]>
 - **Subject:** Fwd: Decision in respect of FOI request 2026-0076
 - **Attachments:** Decision Letter FOI 2026-0076.pdf [application/pdf, 420617B], Schedule of Records - FOI 2026-0076.pdf [application/pdf, 254171B]
@@ -54,10 +54,10 @@ The information in this email is confidential and may be legally privileged. It 
 Brian G Ward
 
 ---------- Forwarded message ---------
-From: Barry Dorgan <barry.dorgan@nationaltransport.ie>
+From: [NTA Official] <[NTA Staff Email Redacted]>
 Date: Fri 17 Apr 2026, 17:29
 Subject: Decision in respect of FOI request 2026-0076
-To: Brian Ward <brian.g.ward@gmail.com>
+To: Brian Ward <[REDACTED_EMAIL]>
 Cc: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
 
@@ -102,7 +102,7 @@ Kind Regards
 Barry
 
 *______________________________*
-*Barry Dorgan  *
+*[NTA Official]  *
 
 *Head of Transport Technology Systems*
 <https://www.transportforireland.ie/available-apps/>

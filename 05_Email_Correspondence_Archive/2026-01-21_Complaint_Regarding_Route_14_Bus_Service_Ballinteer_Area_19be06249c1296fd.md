@@ -2,8 +2,8 @@
 
 ## Message 1 (ID: 19be078322c5fb29)
 - **Date:** Wed, 21 Jan 2026 12:12:11 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Info <info@nationaltransport.ie>, Hugh Creegan <hugh.creegan@nationaltransport.ie>, Derek Malone <Derek.Malone@nationaltransport.ie>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** Info <info@nationaltransport.ie>, [NTA Official] <[NTA Staff Email Redacted]>, [NTA Official] <[NTA Staff Email Redacted]>
 - **Cc:** Shay Brennan <shay.brennan@oireachtas.ie>, sinead.gibney@oireachtas.ie, maeve.oconnell@oireachtas.ie, Neale Richmond <neale.richmond@oireachtas.ie>, Ballinteer Educate Together National School <info@ballinteeretns.ie>
 - **Subject:** Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
@@ -70,19 +70,19 @@ Brian G Ward
 
 ## Message 2 (ID: 19be0787bc54037b)
 - **Date:** Wed, 21 Jan 2026 12:12:30 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 Brian G Ward
 
 ---------- Forwarded message ---------
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Date: Wed 21 Jan 2026, 12:12
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
-To: Info <info@nationaltransport.ie>, Hugh Creegan <
-hugh.creegan@nationaltransport.ie>, Derek Malone <
-Derek.Malone@nationaltransport.ie>
+To: Info <info@nationaltransport.ie>, [NTA Official] <
+[NTA Staff Email Redacted]>, [NTA Official] <
+[NTA Staff Email Redacted]>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie>, <sinead.gibney@oireachtas.ie>,
 <maeve.oconnell@oireachtas.ie>, Neale Richmond <neale.richmond@oireachtas.ie>,
 Ballinteer Educate Together National School <info@ballinteeretns.ie>
@@ -152,7 +152,7 @@ Brian G Ward
 ## Message 3 (ID: 19be10a4fc2e2c40)
 - **Date:** Wed, 21 Jan 2026 14:51:43 +0000
 - **From:** Shay Brennan <Shay.Brennan@oireachtas.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 Dear Brian,
@@ -185,9 +185,9 @@ Shay is a Designated Public Official under the Regulation of Lobbying Act 2015 w
 As your local TD, Shay may send you relevant information about our constituency and governmental matters from time to time. If you’d prefer not to receive these updates, you can easily unsubscribe at any time by clicking unsubscribe on the message or replying with “stop” to this email. For details on how your data is handled, please read the privacy policy <https://shaybrennan.ie/privacy/>
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <info@nationaltransport.ie>; Hugh Creegan <hugh.creegan@nationaltransport.ie>; Derek Malone <Derek.Malone@nationaltransport.ie>
+To: Info <info@nationaltransport.ie>; [NTA Official] <[NTA Staff Email Redacted]>; [NTA Official] <[NTA Staff Email Redacted]>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie>; Sinéad Gibney <sinead.gibney@oireachtas.ie>; Maeve O'Connell <maeve.oconnell@oireachtas.ie>; Neale Richmond <neale.richmond@oireachtas.ie>; Ballinteer Educate Together National School <info@ballinteeretns.ie>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
@@ -233,7 +233,7 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 ## Message 4 (ID: 19be156c6dcf15b8)
 - **Date:** Wed, 21 Jan 2026 16:15:09 +0000
 - **From:** "Maeve O'Connell" <Maeve.OConnell@oireachtas.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 - **Attachments:** image001.png [image/png, 1252619B]
 
@@ -262,9 +262,9 @@ Office Number: 01-6184167
 [cid:image001.png@01DC8AE3.0AFE75D0]
 Deputy Maeve O'Connell is a Designated Public Official under Regulation of Lobbying Act, 2015. See www.lobbying.ie<http://www.lobbying.ie/>
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <info@nationaltransport.ie>; Hugh Creegan <hugh.creegan@nationaltransport.ie>; Derek Malone <Derek.Malone@nationaltransport.ie>
+To: Info <info@nationaltransport.ie>; [NTA Official] <[NTA Staff Email Redacted]>; [NTA Official] <[NTA Staff Email Redacted]>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie>; Sinéad Gibney <sinead.gibney@oireachtas.ie>; Maeve O'Connell <maeve.oconnell@oireachtas.ie>; Neale Richmond <neale.richmond@oireachtas.ie>; Ballinteer Educate Together National School <info@ballinteeretns.ie>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
@@ -310,7 +310,7 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 ## Message 5 (ID: 19bfae9e6098951a)
 - **Date:** Mon, 26 Jan 2026 15:26:28 +0000
 - **From:** Neale Richmond <Neale.Richmond@oireachtas.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
 - **Subject:** Re: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 - **Attachments:** image001.gif [image/gif, 1223B]
 
@@ -329,9 +329,9 @@ Minister of State with responsibility for International Development and Diaspora
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <info@nationaltransport.ie>; Hugh Creegan <hugh.creegan@nationaltransport.ie>; Derek Malone <Derek.Malone@nationaltransport.ie>
+To: Info <info@nationaltransport.ie>; [NTA Official] <[NTA Staff Email Redacted]>; [NTA Official] <[NTA Staff Email Redacted]>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie>; Sinéad Gibney <sinead.gibney@oireachtas.ie>; Maeve O'Connell <maeve.oconnell@oireachtas.ie>; Neale Richmond <neale.richmond@oireachtas.ie>; Ballinteer Educate Together National School <info@ballinteeretns.ie>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
@@ -410,7 +410,7 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 6 (ID: 19bfaf4a8de541d8)
 - **Date:** Mon, 26 Jan 2026 15:38:15 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** Neale Richmond <Neale.Richmond@oireachtas.ie>
 - **Subject:** Re: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 - **Attachments:** image001.gif [image/gif, 1223B], image001.gif [image/gif, 1223B]
@@ -452,11 +452,11 @@ wrote:
 >
 >
 >
-> *From:* Brian Ward <brian.g.ward@gmail.com>
+> *From:* Brian Ward <[REDACTED_EMAIL]>
 > *Sent:* Wednesday 21 January 2026 12:12
-> *To:* Info <info@nationaltransport.ie>; Hugh Creegan <
-> hugh.creegan@nationaltransport.ie>; Derek Malone <
-> Derek.Malone@nationaltransport.ie>
+> *To:* Info <info@nationaltransport.ie>; [NTA Official] <
+> [NTA Staff Email Redacted]>; [NTA Official] <
+> [NTA Staff Email Redacted]>
 > *Cc:* Shay Brennan <shay.brennan@oireachtas.ie>; Sinéad Gibney <
 > sinead.gibney@oireachtas.ie>; Maeve O'Connell <
 > maeve.oconnell@oireachtas.ie>; Neale Richmond <
@@ -569,7 +569,7 @@ wrote:
 ## Message 7 (ID: 19cdd96158926376)
 - **Date:** Wed, 11 Mar 2026 15:48:37 +0000
 - **From:** "Maeve O'Connell" <Maeve.OConnell@oireachtas.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
 - **Subject:** RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 - **Attachments:** image001.png [image/png, 1252619B], image002.png [image/png, 56211B]
 
@@ -627,7 +627,7 @@ Deputy Maeve O’Connell is a Designated Public Official under Regulation of Lob
 
 From: Maeve O'Connell
 Sent: Wednesday 21 January 2026 16:15
-To: 'Brian Ward' <brian.g.ward@gmail.com>
+To: 'Brian Ward' <[REDACTED_EMAIL]>
 Subject: RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 Dear Brian,
@@ -654,9 +654,9 @@ Office Number: 01-6184167
 [cid:image001.png@01DC9509.A1E25040]
 Deputy Maeve O’Connell is a Designated Public Official under Regulation of Lobbying Act, 2015. See www.lobbying.ie<http://www.lobbying.ie/>
 
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <info@nationaltransport.ie<mailto:info@nationaltransport.ie>>; Hugh Creegan <hugh.creegan@nationaltransport.ie<mailto:hugh.creegan@nationaltransport.ie>>; Derek Malone <Derek.Malone@nationaltransport.ie<mailto:Derek.Malone@nationaltransport.ie>>
+To: Info <info@nationaltransport.ie<mailto:info@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie<mailto:shay.brennan@oireachtas.ie>>; Sinéad Gibney <sinead.gibney@oireachtas.ie<mailto:sinead.gibney@oireachtas.ie>>; Maeve O'Connell <maeve.oconnell@oireachtas.ie<mailto:maeve.oconnell@oireachtas.ie>>; Neale Richmond <neale.richmond@oireachtas.ie<mailto:neale.richmond@oireachtas.ie>>; Ballinteer Educate Together National School <info@ballinteeretns.ie<mailto:info@ballinteeretns.ie>>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
@@ -701,8 +701,8 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 8 (ID: 19cddb15c496c7d2)
 - **Date:** Wed, 11 Mar 2026 16:18:33 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 - **Attachments:** image001.png [image/png, 1252619B], image002.png [image/png, 56211B], image001.png [image/png, 1252619B], image001.png [image/png, 1252619B], image002.png [image/png, 56211B]
 
@@ -712,7 +712,7 @@ Brian G Ward
 From: Maeve O'Connell <Maeve.OConnell@oireachtas.ie>
 Date: Wed 11 Mar 2026, 15:48
 Subject: RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
-To: brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+To: [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 
 
 Hi Brian,
@@ -842,7 +842,7 @@ Lobbying Act, 2015. See www.lobbying.ie
 
 *From:* Maeve O'Connell
 *Sent:* Wednesday 21 January 2026 16:15
-*To:* 'Brian Ward' <brian.g.ward@gmail.com>
+*To:* 'Brian Ward' <[REDACTED_EMAIL]>
 *Subject:* RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 
@@ -897,11 +897,11 @@ Lobbying Act, 2015. See www.lobbying.ie
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Wednesday 21 January 2026 12:12
-*To:* Info <info@nationaltransport.ie>; Hugh Creegan <
-hugh.creegan@nationaltransport.ie>; Derek Malone <
-Derek.Malone@nationaltransport.ie>
+*To:* Info <info@nationaltransport.ie>; [NTA Official] <
+[NTA Staff Email Redacted]>; [NTA Official] <
+[NTA Staff Email Redacted]>
 *Cc:* Shay Brennan <shay.brennan@oireachtas.ie>; Sinéad Gibney <
 sinead.gibney@oireachtas.ie>; Maeve O'Connell <maeve.oconnell@oireachtas.ie>;
 Neale Richmond <neale.richmond@oireachtas.ie>; Ballinteer Educate Together
@@ -1011,7 +1011,7 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/
 ## Message 9 (ID: 19d62a96baa07251)
 - **Date:** Mon, 6 Apr 2026 11:59:15 +0000
 - **From:** "Sinéad Gibney" <Sinead.Gibney@oireachtas.ie>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 Hi Brian,
@@ -1031,13 +1031,13 @@ Office of Sinéad Gibney TD
 Tel: [REDACTED]
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <info@nationaltransport.ie>; Hugh Creegan <hugh.creegan@nationaltransport.ie>; Derek Malone <Derek.Malone@nationaltransport.ie>
+To: Info <info@nationaltransport.ie>; [NTA Official] <[NTA Staff Email Redacted]>; [NTA Official] <[NTA Staff Email Redacted]>
 Cc: Shay Brennan <Shay.Brennan@oireachtas.ie>; Sinéad Gibney <Sinead.Gibney@oireachtas.ie>; Maeve O'Connell <Maeve.OConnell@oireachtas.ie>; Neale Richmond <Neale.Richmond@oireachtas.ie>; Ballinteer Educate Together National School <info@ballinteeretns.ie>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
-You don't often get email from brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
+You don't often get email from [REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>. Learn why this is important<https://aka.ms/LearnAboutSenderIdentification>
 Dear Hugh,
 
 I wish to record a complaint about the persistent unreliability of the Route 14 bus service. The current condition of this service has deteriorated to such an extent that it is no longer a mere inconvenience to commuters residing in the Ballinteer area.
@@ -1079,8 +1079,8 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 10 (ID: 19d643604bd587e9)
 - **Date:** Mon, 6 Apr 2026 20:12:34 +0100
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Denise Peppard <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident A] <[REDACTED]>
 - **Subject:** Fwd: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 Brian G Ward
@@ -1089,7 +1089,7 @@ Brian G Ward
 From: Sinéad Gibney <Sinead.Gibney@oireachtas.ie>
 Date: Mon 6 Apr 2026, 12:59
 Subject: RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
-To: Brian Ward <brian.g.ward@gmail.com>
+To: Brian Ward <[REDACTED_EMAIL]>
 
 
 
@@ -1137,11 +1137,11 @@ Tel: [REDACTED]
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Wednesday 21 January 2026 12:12
-*To:* Info <info@nationaltransport.ie>; Hugh Creegan <
-hugh.creegan@nationaltransport.ie>; Derek Malone <
-Derek.Malone@nationaltransport.ie>
+*To:* Info <info@nationaltransport.ie>; [NTA Official] <
+[NTA Staff Email Redacted]>; [NTA Official] <
+[NTA Staff Email Redacted]>
 *Cc:* Shay Brennan <Shay.Brennan@oireachtas.ie>; Sinéad Gibney <
 Sinead.Gibney@oireachtas.ie>; Maeve O'Connell <Maeve.OConnell@oireachtas.ie>;
 Neale Richmond <Neale.Richmond@oireachtas.ie>; Ballinteer Educate Together
@@ -1150,7 +1150,7 @@ National School <info@ballinteeretns.ie>
 
 
 
-You don't often get email from brian.g.ward@gmail.com. Learn why this is
+You don't often get email from [REDACTED_EMAIL]. Learn why this is
 important <https://aka.ms/LearnAboutSenderIdentification>
 
 Dear Hugh,
@@ -1253,13 +1253,13 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/
 
 ## Message 11 (ID: 19d646024ea63031)
 - **Date:** Mon, 6 Apr 2026 20:58:22 +0100
-- **From:** Denise Peppard <[REDACTED]>
-- **To:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** [Local Resident A] <[REDACTED]>
+- **To:** Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** Re: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 Ask for feedback after the meeting?
 
-On Mon 6 Apr 2026, 20:12 Brian Ward, <brian.g.ward@gmail.com> wrote:
+On Mon 6 Apr 2026, 20:12 Brian Ward, <[REDACTED_EMAIL]> wrote:
 
 >
 >
@@ -1269,7 +1269,7 @@ On Mon 6 Apr 2026, 20:12 Brian Ward, <brian.g.ward@gmail.com> wrote:
 > From: Sinéad Gibney <Sinead.Gibney@oireachtas.ie>
 > Date: Mon 6 Apr 2026, 12:59
 > Subject: RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
-> To: Brian Ward <brian.g.ward@gmail.com>
+> To: Brian Ward <[REDACTED_EMAIL]>
 >
 >
 >
@@ -1317,11 +1317,11 @@ On Mon 6 Apr 2026, 20:12 Brian Ward, <brian.g.ward@gmail.com> wrote:
 >
 >
 >
-> *From:* Brian Ward <brian.g.ward@gmail.com>
+> *From:* Brian Ward <[REDACTED_EMAIL]>
 > *Sent:* Wednesday 21 January 2026 12:12
-> *To:* Info <info@nationaltransport.ie>; Hugh Creegan <
-> hugh.creegan@nationaltransport.ie>; Derek Malone <
-> Derek.Malone@nationaltransport.ie>
+> *To:* Info <info@nationaltransport.ie>; [NTA Official] <
+> [NTA Staff Email Redacted]>; [NTA Official] <
+> [NTA Staff Email Redacted]>
 > *Cc:* Shay Brennan <Shay.Brennan@oireachtas.ie>; Sinéad Gibney <
 > Sinead.Gibney@oireachtas.ie>; Maeve O'Connell <
 > Maeve.OConnell@oireachtas.ie>; Neale Richmond <
@@ -1331,7 +1331,7 @@ On Mon 6 Apr 2026, 20:12 Brian Ward, <brian.g.ward@gmail.com> wrote:
 >
 >
 >
-> You don't often get email from brian.g.ward@gmail.com. Learn why this is
+> You don't often get email from [REDACTED_EMAIL]. Learn why this is
 > important <https://aka.ms/LearnAboutSenderIdentification>
 >
 > Dear Hugh,
@@ -1437,7 +1437,7 @@ On Mon 6 Apr 2026, 20:12 Brian Ward, <brian.g.ward@gmail.com> wrote:
 ## Message 12 (ID: 19dd45172b65b3ea)
 - **Date:** Tue, 28 Apr 2026 13:39:54 +0000
 - **From:** "Maeve O'Connell" <Maeve.OConnell@oireachtas.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
 - **Subject:** RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 - **Attachments:** image001.png [image/png, 1252619B], image002.png [image/png, 56211B]
 
@@ -1489,7 +1489,7 @@ Deputy Maeve O’Connell is a Designated Public Official under Regulation of Lob
 
 From: Maeve O'Connell
 Sent: Wednesday 11 March 2026 15:49
-To: brian.g.ward@gmail.com
+To: [REDACTED_EMAIL]
 Subject: RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 Hi Brian,
@@ -1545,7 +1545,7 @@ Deputy Maeve O’Connell is a Designated Public Official under Regulation of Lob
 
 From: Maeve O'Connell
 Sent: Wednesday 21 January 2026 16:15
-To: 'Brian Ward' <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+To: 'Brian Ward' <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Subject: RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 Dear Brian,
@@ -1572,9 +1572,9 @@ Office Number: 01-6184167
 [cid:image001.png@01DCB223.A013E490]
 Deputy Maeve O’Connell is a Designated Public Official under Regulation of Lobbying Act, 2015. See www.lobbying.ie<http://www.lobbying.ie/>
 
-From: Brian Ward <brian.g.ward@gmail.com<mailto:brian.g.ward@gmail.com>>
+From: Brian Ward <[REDACTED_EMAIL]<mailto:[REDACTED_EMAIL]>>
 Sent: Wednesday 21 January 2026 12:12
-To: Info <info@nationaltransport.ie<mailto:info@nationaltransport.ie>>; Hugh Creegan <hugh.creegan@nationaltransport.ie<mailto:hugh.creegan@nationaltransport.ie>>; Derek Malone <Derek.Malone@nationaltransport.ie<mailto:Derek.Malone@nationaltransport.ie>>
+To: Info <info@nationaltransport.ie<mailto:info@nationaltransport.ie>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>; [NTA Official] <[NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]>>
 Cc: Shay Brennan <shay.brennan@oireachtas.ie<mailto:shay.brennan@oireachtas.ie>>; Sinéad Gibney <sinead.gibney@oireachtas.ie<mailto:sinead.gibney@oireachtas.ie>>; Maeve O'Connell <maeve.oconnell@oireachtas.ie<mailto:maeve.oconnell@oireachtas.ie>>; Neale Richmond <neale.richmond@oireachtas.ie<mailto:neale.richmond@oireachtas.ie>>; Ballinteer Educate Together National School <info@ballinteeretns.ie<mailto:info@ballinteeretns.ie>>
 Subject: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
@@ -1619,8 +1619,8 @@ Oireachtas email policy and disclaimer. oireachtas.ie/en/email-policy/<https://w
 
 ## Message 13 (ID: 19dd53a633a7c635)
 - **Date:** Tue, 28 Apr 2026 18:54:26 +0100
-- **From:** Brian Ward <brian.g.ward@gmail.com>
-- **To:** Ruth Brennan <[REDACTED]>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
+- **To:** [Local Resident B] <[REDACTED]>
 - **Subject:** Fwd: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 - **Attachments:** image001.png [image/png, 1252619B], image002.png [image/png, 56211B], image001.png [image/png, 1252619B], image001.png [image/png, 1252619B], image002.png [image/png, 56211B], image001.png [image/png, 1252619B]
 
@@ -1632,7 +1632,7 @@ Brian G Ward
 From: Maeve O'Connell <Maeve.OConnell@oireachtas.ie>
 Date: Tue 28 Apr 2026, 14:40
 Subject: RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
-To: brian.g.ward@gmail.com <brian.g.ward@gmail.com>
+To: [REDACTED_EMAIL] <[REDACTED_EMAIL]>
 
 
 Hi Brian,
@@ -1741,7 +1741,7 @@ Lobbying Act, 2015. See www.lobbying.ie
 
 *From:* Maeve O'Connell
 *Sent:* Wednesday 11 March 2026 15:49
-*To:* brian.g.ward@gmail.com
+*To:* [REDACTED_EMAIL]
 *Subject:* RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 
@@ -1873,7 +1873,7 @@ Lobbying Act, 2015. See www.lobbying.ie
 
 *From:* Maeve O'Connell
 *Sent:* Wednesday 21 January 2026 16:15
-*To:* 'Brian Ward' <brian.g.ward@gmail.com>
+*To:* 'Brian Ward' <[REDACTED_EMAIL]>
 *Subject:* RE: Complaint Regarding Route 14 Bus Service: Ballinteer Area
 
 
@@ -1928,11 +1928,11 @@ Lobbying Act, 2015. See www.lobbying.ie
 
 
 
-*From:* Brian Ward <brian.g.ward@gmail.com>
+*From:* Brian Ward <[REDACTED_EMAIL]>
 *Sent:* Wednesday 21 January 2026 12:12
-*To:* Info <info@nationaltransport.ie>; Hugh Creegan <
-hugh.creegan@nationaltransport.ie>; Derek Malone <
-Derek.Malone@nationaltransport.ie>
+*To:* Info <info@nationaltransport.ie>; [NTA Official] <
+[NTA Staff Email Redacted]>; [NTA Official] <
+[NTA Staff Email Redacted]>
 *Cc:* Shay Brennan <shay.brennan@oireachtas.ie>; Sinéad Gibney <
 sinead.gibney@oireachtas.ie>; Maeve O'Connell <maeve.oconnell@oireachtas.ie>;
 Neale Richmond <neale.richmond@oireachtas.ie>; Ballinteer Educate Together

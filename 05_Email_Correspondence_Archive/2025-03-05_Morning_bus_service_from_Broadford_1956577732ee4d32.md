@@ -2,9 +2,9 @@
 
 ## Message 1 (ID: 1956577732ee4d32)
 - **Date:** Wed, 5 Mar 2025 08:41:09 +0000
-- **From:** Denise Peppard <[REDACTED]>
+- **From:** [Local Resident A] <[REDACTED]>
 - **To:** pobrien@cllr.dlrcoco.ie
-- **Cc:** ICE 1 Brian Ward <brian.g.ward@gmail.com>
+- **Cc:** ICE 1 Brian Ward <[REDACTED_EMAIL]>
 - **Subject:** Morning bus service from Broadford
 - **Attachments:** Screenshot_20250305_073848_TFI Live.jpg [image/jpeg, 295518B], IMG-20250304-WA0001.jpg [image/jpeg, 93084B]
 
@@ -35,8 +35,8 @@ Denise
 ## Message 2 (ID: 1956abf405d1383e)
 - **Date:** Thu, 6 Mar 2025 09:17:47 +0000
 - **From:** "Peter O'Brien" <pobrien@cllr.dlrcoco.ie>
-- **To:** Denise Peppard <[REDACTED]>
-- **Cc:** Brian Ward ICE <brian.g.ward@gmail.com>
+- **To:** [Local Resident A] <[REDACTED]>
+- **Cc:** Brian Ward ICE <[REDACTED_EMAIL]>
 - **Subject:** Re: Morning bus service from Broadford
 
 Hi Denise,
@@ -49,7 +49,7 @@ Kind regards,
 Peter
 
 
-On 5 Mar 2025, at 08:41, Denise Peppard <[REDACTED]> wrote:
+On 5 Mar 2025, at 08:41, [Local Resident A] <[REDACTED]> wrote:
 
 ﻿
 

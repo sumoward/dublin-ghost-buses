@@ -2,15 +2,14 @@
 
 ## Message 1 (ID: 19d060b2fd56ccd0)
 - **Date:** Thu, 19 Mar 2026 12:21:29 +0000
-- **From:** Brian Ward <brian.g.ward@gmail.com>
+- **From:** Brian Ward <[REDACTED_EMAIL]>
 - **To:** foi@nationaltransport.ie
 - **Subject:** Request for Internal Review – FOI 2026-0042
 - **Attachments:** NTA Decision.pdf [application/pdf, 277449B]
 
 Dear FOI Unit,
 
-I am writing to seek an internal review of the decision made by Barry
-Dorgan on 4 February 2026 regarding FOI request 2026-0042 (attached). My
+I am writing to seek an internal review of the decision made by [NTA Official] on 4 February 2026 regarding FOI request 2026-0042 (attached). My
 request for review is based on the belief that the refusal under Section
 15(1)(a)—on the grounds that the records do not exist—is incorrect and
 contradicts internal NTA communications.
@@ -20,17 +19,17 @@ contradicts internal NTA communications.
 In the formal decision, the NTA stated it "does not have any reports or
 internal correspondence" regarding defects or "ghost bus" occurrences.
 However, I wish to highlight a direct contradiction in an internal email
-from Bernard Higgins dated Monday, 26 January 2026 (Ref: FOI 2026-0030) .
+from [NTA Official] dated Monday, 26 January 2026 (Ref: FOI 2026-0030) .
 
 ------email text—----
 
-From: Bernard Higgins <Bernard.Higgins@nationaltransport.ie>
+From: [NTA Official] <[NTA Staff Email Redacted]>
 
 Sent: Monday 26 January 2026 11:46
 
-To: Jeremy Ryan <jeremy.ryan@nationaltransport.ie>; Ger Regan <
-Ger.Regan@nationaltransport.ie>; Diarmuid Bailey <
-Diarmuid.Bailey@nationaltransport.ie>
+To: [NTA Official] <[NTA Staff Email Redacted]>; [NTA Official] <
+[NTA Staff Email Redacted]>; [NTA Official] <
+[NTA Staff Email Redacted]>
 
 Cc: Freedom of Information NTA <
 FreedomofInformation.NTA@nationaltransport.ie>
@@ -50,7 +49,7 @@ exist and Mr. Dorgan’s subsequent formal refusal stating they do not. I
 request that:
 
 
-Bernard Higgins be specifically followed up with to identify the
+[NTA Official] be specifically followed up with to identify the
 information he believed would be revealed by "Item two" .
 
 If Mr. Higgins’ professional opinion has changed since January 26, the NTA
@@ -91,7 +90,7 @@ scheduled times being displayed for non-existent services.
 
 Internal Discussion: All notes and communications regarding the processing
 of FOI 2026-0042 and FOI 2026-0030, including the full email thread
-involving Bernard Higgins.
+involving [NTA Official].
 
 Operator Compliance & Accountability: Records of communications with Dublin
 Bus or other operators regarding their failure to "cancel the bus off the

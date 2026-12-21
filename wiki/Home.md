@@ -124,4 +124,4 @@ records remain the copyright of their creators; reuse of public-sector
 information is encouraged with attribution. Cite as: *Brian Ward, Dublin Ghost
 Buses — NTA / Dublin Bus Route 14 FOI Archive,
 github.com/sumoward/dublin-ghost-buses*, with the FOI reference for the specific
-record. Corrections: open an issue or email brian.g.ward@gmail.com.
+record. Corrections: open an issue or email [REDACTED_EMAIL].

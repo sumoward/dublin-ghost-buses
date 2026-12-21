@@ -3,8 +3,8 @@
 ## Message 1 (ID: 19c95b95a6f5de9d)
 - **Date:** Wed, 25 Feb 2026 16:54:31 +0000
 - **From:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
-- **To:** "brian.g.ward@gmail.com" <brian.g.ward@gmail.com>
-- **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>, Aoife Smith <Aoife.Smith@nationaltransport.ie>
+- **To:** "[REDACTED_EMAIL]" <[REDACTED_EMAIL]>
+- **Cc:** Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>, [NTA Official] <[NTA Staff Email Redacted]>
 - **Subject:** NTA: Acknowledgement of your FOI request 2026-0061
 - **Attachments:** image001.png [image/png, 36044B]
 
@@ -29,7 +29,7 @@ I refer to your FOI request under the Freedom of Information Act 2014 for record
 
 [Letters in square brackets added by the FOI Unit to facilitate the request]
 
-The Decision Maker handling your FOI request is Aoife Smith who may be contacted at Aoife.Smith@nationaltransport.ie<mailto:Aoife.Smith@nationaltransport.ie> should you have any questions or concerns relating to your request.
+The Decision Maker handling your FOI request is [NTA Official] who may be contacted at [NTA Staff Email Redacted]<mailto:[NTA Staff Email Redacted]> should you have any questions or concerns relating to your request.
 A final decision on your request would normally be sent to you within 4 weeks, where a week is defined as 5 working days excluding the weekend and public holidays. Due to the St Patrick’s Day Public Holiday on Tuesday 17 March 2026, this means that you can expect a decision letter to issue not later than Tuesday 24 March 2026.
 
 There are some limited situations under the FOI Act which could mean that the period for a final decision may be longer than this 4-week period. If this occurs in the case of your request, you will be advised promptly in writing setting out the reason and the new decision date.
@@ -42,7 +42,7 @@ Please do not hesitate to contact me if you have any queries in respect of this 
 
 Yours sincerely,
 
-Neil Doherty
+[NTA Official]
 Senior Public Affairs Officer
 
 
@@ -50,7 +50,7 @@ Senior Public Affairs Officer
 
 
 
-From: Brian Ward <brian.g.ward@gmail.com>
+From: Brian Ward <[REDACTED_EMAIL]>
 Sent: Monday 23 February 2026 11:59
 To: Freedom of Information NTA <FreedomofInformation.NTA@nationaltransport.ie>
 Subject:
