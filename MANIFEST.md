@@ -12,9 +12,9 @@ Hashes reflect the redacted publication copies (see "Redactions" in README.md).
 | `00_Master_Dossier_and_Drafts/Draft_Email_All_49_Dublin_TDs.md` | 10,152 | `ce5f798ce3f95007c19775acd0f0f8a7cf84ae609237dcb1f0fa8224b6c89cb2` |
 | `00_Master_Dossier_and_Drafts/Draft_Email_Information_Commissioner_OIC.md` | 13,279 | `a519e1f2e8a4147cb8e778801b7a1b61ff01200e8ceb1d7a10a43bcdf3ec6967` |
 | `00_Master_Dossier_and_Drafts/Draft_Email_Irish_Media_Editors.md` | 10,904 | `1fb22ef7dfb9e10cbcc98d7b12777b4986fb49786f01396f63264e926917f3ba` |
-| `00_Master_Dossier_and_Drafts/NTA_Dublin_Bus_Master_Collated_Dossier.docx` | 1,846,587 | `c26ac5949502a8b6cca160f5cec2fb2caf70040cb56df998e4bf9a71471e242c` |
+| `00_Master_Dossier_and_Drafts/NTA_Dublin_Bus_Master_Collated_Dossier.docx` | 34,766 | `4343cb5bf70723fbc5f74fd55e2372637f7bd637268a5ec4b4b9a45426f91228` |
 | `00_Master_Dossier_and_Drafts/NTA_Dublin_Bus_Master_Collated_Dossier.md` | 43,633 | `8c1f6de1c065430648e49738ce2116ac3949982240ed3f02ac672912e39c71e9` |
-| `00_Master_Dossier_and_Drafts/NTA_Dublin_Bus_Master_Collated_Dossier.pdf` | 463,969 | `08040a8af1b8fda78a2dffa5e2756a98f91a6afb518581706c4e02425df6f77f` |
+| `00_Master_Dossier_and_Drafts/NTA_Dublin_Bus_Master_Collated_Dossier.pdf` | 124,745 | `18175caf700dca6daae46c00da1d4108ec46905908580d17b400a62f06a60144` |
 | `00_Master_Dossier_and_Drafts/README_Index.txt` | 2,551 | `c2e5ad68ca268d36c720f27e9bd1e4ebbca4b7f8fd2b0621e41bf0b4f37dea11` |
 | `01_FOI_Decisions_and_Schedules/Decision Letter FOI 2026-0076.pdf` | 420,617 | `7f3ca51053dee13ba0bda81ae3e7e35b11f7411dc1a74a4de15f99c1bf47eb6f` |
 | `01_FOI_Decisions_and_Schedules/FOI 2026-0030 - Internal Review.pdf` | 369,031 | `47f95d09e74276df0b913d47821d7badbc2d1569011ddcf3d073484d17f0887b` |
