@@ -1,0 +1,5 @@
+# Python dependencies for build_graphics.py and build_all_routes.py
+# Note: build_all_routes.py also requires the `pdftotext` CLI (e.g. `poppler-utils` on Debian/Ubuntu or `poppler` via Homebrew).
+matplotlib>=3.8
+openpyxl>=3.1
+pandas>=2.1

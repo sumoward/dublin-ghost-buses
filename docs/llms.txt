@@ -26,7 +26,4 @@ Headline (campaign findings, verify against raw data before citing): 6,656 "Ghos
 - [Glossary](https://github.com/sumoward/dublin-ghost-buses/blob/main/wiki/Glossary.md)
 - [MANIFEST](https://github.com/sumoward/dublin-ghost-buses/blob/main/MANIFEST.md): full file list, sizes, SHA-256
 
-## Optional
-- [llms-full.txt](https://sumoward.github.io/dublin-ghost-buses/llms-full.txt): concatenated key markdown for one-shot context loading
-
 Licence: CC BY 4.0 unless a file states otherwise. Cite: Brian Ward, Dublin Ghost Buses — NTA / Dublin Bus Route 14 FOI Archive, github.com/sumoward/dublin-ghost-buses, plus FOI reference for the specific record.

@@ -8,14 +8,17 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
 
-OUT = os.path.dirname(os.path.abspath(__file__))
+OUT = os.environ.get("GHOSTBUS_OUT_DIR", os.path.dirname(os.path.abspath(__file__)))
+FMT = os.environ.get("GHOSTBUS_FORMAT", "svg").lstrip(".")
 SALMON, INK, CLARET, TEAL, GREY = "#fff1e5", "#33302e", "#990f3d", "#0d7680", "#8a8580"
 plt.rcParams.update({"font.family":"serif","font.serif":["DejaVu Serif","Noto Serif"],
  "text.color":INK,"axes.edgecolor":GREY,"axes.labelcolor":INK,"xtick.color":INK,"ytick.color":INK,
  "figure.facecolor":SALMON,"axes.facecolor":SALMON,"savefig.facecolor":SALMON})
 
 def save(fig,name):
-    fig.tight_layout(); fig.savefig(os.path.join(OUT,name),dpi=200); plt.close(fig); print(name)
+    stem, _ = os.path.splitext(name)
+    out_name = f"{stem}.{FMT}"
+    fig.tight_layout(); fig.savefig(os.path.join(OUT,out_name),dpi=200); plt.close(fig); print(out_name)
 def style(ax,title,sub=None):
     ax.set_title(title,loc="left",fontsize=15,fontweight="bold",pad=30)
     if sub: ax.text(0,1.02,sub,transform=ax.transAxes,fontsize=9.5,color=GREY)
