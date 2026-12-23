@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """Extract per-route RTPI ghost/no-show + punctuality/EWT/lost-km from raw archive, FT charts+CSVs."""
 import openpyxl, glob, os, re, subprocess, csv
+from pathlib import Path
 from collections import Counter, defaultdict
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-OUT=os.path.expanduser("~/workspace/your_files/dublin-bus-route-graphics-2026-12-21")
-ARC=os.path.expanduser("~/workspace/nta_foi/dublin-ghost-buses")
+_HERE = Path(__file__).resolve().parent
+OUT = os.environ.get("GHOSTBUS_OUT_DIR", str(_HERE))
+ARC = os.environ.get("GHOSTBUS_ARCHIVE_DIR", str(_HERE.parents[1]))
+FMT = os.environ.get("GHOSTBUS_FORMAT", "svg").lstrip(".")
 SALMON="#fff1e5"; INK="#33302e"; CLARET="#990f3d"; TEAL="#0d7680"; GREY="#807973"; GOLD="#b58900"
 plt.rcParams.update({"figure.facecolor":SALMON,"axes.facecolor":SALMON,"savefig.facecolor":SALMON,
  "font.family":"serif","text.color":INK,"axes.edgecolor":GREY,"axes.labelcolor":INK,
@@ -209,7 +212,7 @@ ax.axvline(net_gn,color=INK,ls="--",lw=1); ax.text(net_gn,len(worst)-.4,f" netwo
 ax.set_xlim(0,worst.ghost_noshow_pct.max()*1.35)
 style(ax,"Ghost buses are not just a Route 14 problem","RTPI street audits Q1 2023–Q4 2025 (Q2 2024 missing) · worst 20 routes with n≥100 · Ghost + No Show %","% of audited departures coded Ghost or No Show")
 footnote(fig,"Source: 11 NTA/Tracsis RTPI workbooks, departure coding, raw rows n=14,462 (workbook summaries total 14,459; see reconciliation CSV). Sampled stops only — not cancellations.")
-fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/09_rtpi_ghost_noshow_worst20_routes.png",dpi=200); plt.close(fig)
+fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/09_rtpi_ghost_noshow_worst20_routes.{FMT}",dpi=200); plt.close(fig)
 
 best=rank.tail(15).iloc[::-1]
 fig,ax=plt.subplots(figsize=(11,6))
@@ -219,7 +222,7 @@ for y,(_,r) in enumerate(best.iterrows()):
 ax.axvline(net_gn,color=INK,ls="--",lw=1); ax.set_xlim(0,max(best.ghost_noshow_pct.max()*1.4,net_gn*1.25))
 style(ax,"The cleanest audited routes","RTPI audits Q1 2023–Q4 2025 · lowest Ghost + No Show %, routes with n≥100 only","% Ghost or No Show")
 footnote(fig,"Small samples excluded. Zero events in ~100 audits does not prove a route never ghosts. Source: raw RTPI workbooks, departure coding.")
-fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/10_rtpi_ghost_noshow_best15_routes.png",dpi=200); plt.close(fig)
+fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/10_rtpi_ghost_noshow_best15_routes.{FMT}",dpi=200); plt.close(fig)
 
 # scatter n vs rate all routes
 fig,ax=plt.subplots(figsize=(11,6.5))
@@ -234,7 +237,7 @@ ax.axhline(net_gn,color=INK,ls="--",lw=1); ax.set_xscale("log"); ax.legend(frame
 style(ax,"Every audited route, with its sample size","112 routes in RTPI audits 2023–2025 · log scale · grey routes have too few audits to rank","Audited departures (n, log scale)")
 ax.set_ylabel("Ghost + No Show %"); ax.grid(axis="y",color="#d8cfc4",lw=.7)
 footnote(fig,"Route 14: 10/646 = 1.55%, below network 2.45% — street audits flatter it vs lost-km/EWT contract data. Source: raw RTPI workbooks.")
-fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/11_rtpi_all_routes_n_vs_ghost_rate.png",dpi=200); plt.close(fig)
+fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/11_rtpi_all_routes_n_vs_ghost_rate.{FMT}",dpi=200); plt.close(fig)
 
 # punctuality failures worst
 p=psum[psum.assessed>=13].head(20).iloc[::-1]
@@ -245,7 +248,7 @@ for y,(_,r) in enumerate(p.iterrows()):
 ax.set_xlim(0,128)
 style(ax,"Low-frequency punctuality: routes that keep missing their standard","NTA route-by-route punctuality P7 2023–P6 2025 · % of periods below route MPS (A 70% / B 76% / C·Express 80%)","% of assessed periods failed")
 footnote(fig,"Source: Q3 2023–Q2 2025 Punctuality Report Route-by-Route PDF, extracted table. Route 14 is high-frequency (EWT), not in this table.")
-fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/12_punctuality_failure_worst20_routes.png",dpi=200); plt.close(fig)
+fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/12_punctuality_failure_worst20_routes.{FMT}",dpi=200); plt.close(fig)
 
 # lost km failures worst (all routes incl 14)
 l=lsum[lsum.assessed>=13].head(20).iloc[::-1]
@@ -256,7 +259,7 @@ for y,(_,r) in enumerate(l.iterrows()):
 ax.set_xlim(0,128)
 style(ax,"Lost kilometres: who breaches the 2% standard most often?","NTA reliability route-by-route P7 2023–P6 2025 · deductible lost km >2% = failed period","% of assessed periods failed")
 footnote(fig,"Source: Reliability Report PDF extracted table. Deductible = after excused km removed; actual lost km is higher (Route 14 2025: 6.49% actual vs 4.32% deductible).")
-fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/13_lost_km_failure_worst20_routes.png",dpi=200); plt.close(fig)
+fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/13_lost_km_failure_worst20_routes.{FMT}",dpi=200); plt.close(fig)
 
 # EWT failures all high-freq
 e=esum.sort_values("failure_pct").copy()
@@ -267,7 +270,7 @@ for y,(_,r) in enumerate(e.iterrows()):
 ax.set_xlim(0,135)
 style(ax,"Excess wait time: high-frequency routes vs their standard","NTA EWT P7 2023–P6 2025 · % periods above route MPS · Route 14 in claret","% of assessed periods failed")
 footnote(fig,"Source: Punctuality Report Route-by-Route PDF, high-frequency EWT tables + MPS table p.1. E1/E2/G1/G2/S2/26 enter 2025 only.")
-fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/14_ewt_failure_high_frequency_routes.png",dpi=200); plt.close(fig)
+fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(f"{OUT}/14_ewt_failure_high_frequency_routes.{FMT}",dpi=200); plt.close(fig)
 
 # yearly ghost trend top routes? network + 14 by year
 yr=agg(df,["year"]); yr14=agg(df[df.route=="14"],["year"])
@@ -280,7 +283,7 @@ ax.set_xticks([2023,2024,2025]); ax.legend(frameon=False)
 style(ax,"Ghost + No Show rate by year","RTPI audits · 2024 has only Q1/Q3/Q4 (Q2 missing) · sampled stops","Ghost + No Show %")
 ax.set_xlabel(""); ax.grid(axis="y",color="#d8cfc4",lw=.7)
 footnote(fig,"Source: raw RTPI workbooks, departure coding. Q4 2025 recorded zero Incorrect/No Show network-wide — treat late improvement cautiously.")
-fig.tight_layout(rect=[0,.05,1,1]); fig.savefig(f"{OUT}/15_rtpi_ghost_rate_by_year_network_vs_14.png",dpi=200); plt.close(fig)
+fig.tight_layout(rect=[0,.05,1,1]); fig.savefig(f"{OUT}/15_rtpi_ghost_rate_by_year_network_vs_14.{FMT}",dpi=200); plt.close(fig)
 
 print("\nPOOLED n>=100 worst:\n",rank.head(12)[["route","n","ghost","no_show","incorrect","ghost_noshow_pct"]].to_string(index=False))
 print("\nbest:\n",rank.tail(8)[["route","n","ghost_noshow","ghost_noshow_pct"]].to_string(index=False))

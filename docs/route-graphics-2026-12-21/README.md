@@ -56,7 +56,6 @@ figure.chart figcaption{font-size:.9em;color:#555;margin-top:.35em}
 - RTPI: Tracsis audits 20–24 stops/quarter, 11 quarters, Q2 2024 omitted; Stop 2848 dropped 2025; Q4 2025 zero Incorrect/No Show network-wide. Ghost = arrived, never on RTPI; No Show = on RTPI, vanished. Neither measures cancellations.
 - Lost km actual vs deductible (FOI 2026-0030 Record 1), standard 2.0%; EWT standard 1.40 min.
 - 6,656 ghost/no-show complaints not route-split in material held — no per-route complaint chart possible yet.
-- HTML page: not built here (subagent artifact restriction); this README is the page, parent can render as FT HTML artifact embedding the PNGs.
 
 ## CSVs
 `running_times_high_frequency.csv`, `rtpi_quarterly_network_vs_route14.csv`, `route14_lost_km_2025.csv`, `route14_longitudinal_2023_2025.csv`, `punctuality_routes_74_116_summary.csv`. Rebuild: `build_graphics.py`.
