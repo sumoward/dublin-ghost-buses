@@ -76,44 +76,47 @@ style(ax,"Who still misses the padded timetable?","New E1 runs 10.9 min behind i
 footnote(fig,"Derived: actual − planned, Feb 2025, dossier §4.3. Negative = faster than timetable on average.")
 save(fig,"03_actual_vs_planned_2025.png")
 
-# ---- RTPI quarterly (dossier 4.4) ----
+# ---- RTPI quarterly: raw coded rows (rtpi_network_by_quarter.csv / rtpi_reconciliation_by_quarter.csv);
+# Route 14 raw = summary. Tuple: quarter, network n, correct, incorrect, ghost, no_show,
+# route14 n, r14 correct, r14 incorrect, r14 ghost, r14 no_show.
 rtpi=[("Q1 2023",1320,1253,25,33,9,73,70,3,0,0),("Q2 2023",1175,1141,9,18,7,39,39,0,0,0),
-("Q3 2023",1335,1311,7,15,2,76,74,1,1,0),("Q4 2023",1343,1282,9,41,11,74,71,1,2,0),
-("Q1 2024",1342,1272,10,50,10,76,75,1,0,0),("Q3 2024",1376,1343,5,24,4,58,57,0,1,0),
-("Q4 2024",1077,1059,0,17,1,40,40,0,0,0),("Q1 2025",1111,1087,4,19,1,20,18,0,1,1),
-("Q2 2025",1039,1016,3,18,2,20,20,0,0,0),("Q3 2025",1585,1544,11,29,1,97,93,0,4,0),
-("Q4 2025",1756,1723,0,33,0,73,73,0,0,0)]
+("Q3 2023",1335,1311,7,15,2,76,74,1,1,0),("Q4 2023",1344,1281,9,42,12,74,71,1,2,0),
+("Q1 2024",1342,1271,10,51,10,76,75,1,0,0),("Q3 2024",1376,1343,5,24,4,58,57,0,1,0),
+("Q4 2024",1077,1059,0,17,1,40,40,0,0,0),("Q1 2025",1111,1084,4,22,1,20,18,0,1,1),
+("Q2 2025",1039,1015,3,19,2,20,20,0,0,0),("Q3 2025",1585,1544,11,29,1,97,93,0,4,0),
+("Q4 2025",1758,1723,0,35,0,73,73,0,0,0)]
 with open(f"{OUT}/rtpi_quarterly_network_vs_route14.csv","w",newline="") as f:
     w=csv.writer(f); w.writerow(["quarter","network_obs","correct","incorrect","ghost","no_show","ghost_noshow_pct","route14_obs","r14_correct","r14_incorrect","r14_ghost","r14_no_show","r14_ghost_noshow_pct"])
     for q,n,c,i,g,ns,rn,rc,ri,rg,rns in rtpi:
         w.writerow([q,n,c,i,g,ns,round(100*(g+ns)/n,2),rn,rc,ri,rg,rns,round(100*(rg+rns)/rn,2)])
 fig,ax=plt.subplots(figsize=(10.5,5.6))
-x=range(len(rtpi)); net=[100*(r[4]+r[5])/r[1] for r in rtpi]; r14=[100*(r[9]+r[10])/r[7] for r in rtpi]
+x=range(len(rtpi)); net=[100*(r[4]+r[5])/r[1] for r in rtpi]; r14=[100*(r[9]+r[10])/r[6] for r in rtpi]
 ax.plot(x,net,marker="o",color=TEAL,lw=2.4,label="All routes at audited stops")
 ax.plot(x,r14,marker="s",color=CLARET,lw=2.4,label="Route 14 only")
 for i,(a,b) in enumerate(zip(net,r14)):
     ax.annotate(f"{a:.1f}",(i,a),textcoords="offset points",xytext=(0,8),ha="center",fontsize=8,color=TEAL)
-    ax.annotate(f"{b:.1f}",(i,b),textcoords="offset points",xytext=(0,-14),ha="center",fontsize=8,color=CLARET)
+    off,ha=((12,-4),"left") if b>=10 else ((0,-14),"center")
+    ax.annotate(f"{b:.1f}",(i,b),textcoords="offset points",xytext=off,ha=ha,fontsize=8,color=CLARET)
 ax.set_xticks(list(x)); ax.set_xticklabels([r[0] for r in rtpi],rotation=35,ha="right")
 ax.set_ylabel("Ghost + No Show (% of observations)"); ax.grid(axis="y",color="#e6d9c8",lw=.7); ax.grid(axis="x",visible=False)
 style(ax,"Ghost buses in the street audits: network vs Route 14","Q2 2024 audit omitted from FOI release. Route 14 samples small (20–97/quarter) — treat spikes cautiously.")
 ax.legend(frameon=False,loc="upper right")
-footnote(fig,"Source: Tracsis RTPI audits FOI 2026-0060, dossier §4.4. 14,459 obs; Route 14 n=646. Ghost=bus arrived never on RTPI; No Show=on RTPI, vanished.")
+footnote(fig,"Source: Tracsis RTPI audits FOI 2026-0060, raw coded rows. 14,462 obs; Route 14 n=646. Ghost=bus arrived never on RTPI; No Show=on RTPI, vanished.")
 save(fig,"04_rtpi_ghost_rate_network_vs_route14.png")
 
-# RTPI composition totals
+# RTPI composition totals (raw coded rows, matching charts 09-15)
 fig,ax=plt.subplots(figsize=(10,4.8))
-cats=["Correct","Incorrect","Ghost","No Show"]; net=[14031,83,297,48]; r14=[630,6,9,1]
-ax.barh(["All routes (n=14,459)","Route 14 (n=646)"],[100*net[0]/sum(net),100*r14[0]/sum(r14)],color=TEAL,height=.5,label="Correct")
+cats=["Correct","Incorrect","Ghost","No Show"]; net=[14025,83,305,49]; r14=[630,6,9,1]
+ax.barh(["All routes (n=14,462)","Route 14 (n=646)"],[100*net[0]/sum(net),100*r14[0]/sum(r14)],color=TEAL,height=.5,label="Correct")
 left=[100*net[0]/sum(net),100*r14[0]/sum(r14)]
 for j,col in [(1,GREY),(2,CLARET),(3,INK)]:
     vals=[100*net[j]/sum(net),100*r14[j]/sum(r14)]
-    ax.barh(["All routes (n=14,459)","Route 14 (n=646)"],vals,left=left,color=col,height=.5,label=cats[j])
+    ax.barh(["All routes (n=14,462)","Route 14 (n=646)"],vals,left=left,color=col,height=.5,label=cats[j])
     left=[l+v for l,v in zip(left,vals)]
 ax.set_xlim(94,100.4); ax.set_xlabel("% of observations (axis truncated at 94%)")
-style(ax,"RTPI audit outcomes, 11 quarters pooled","Network: 297 Ghost + 48 No Show (2.39%). Route 14: 9 Ghost + 1 No Show (1.55%) — audits flatter Route 14 vs lost-km data.")
+style(ax,"RTPI audit outcomes, 11 quarters pooled","Network 305 Ghost + 49 No Show (2.45%); Route 14 9+1 (1.55%) — audits flatter Route 14.")
 ax.legend(frameon=False,ncol=4,loc="lower center",bbox_to_anchor=(.5,-.32))
-footnote(fig,"Source: dossier §4.4 / RTPI summary. Stop 2848 dropped in 2025; Q4 2025 recorded 0 Incorrect/No Show network-wide.")
+footnote(fig,"Source: raw coded RTPI rows (see rtpi_reconciliation_by_quarter.csv). Stop 2848 dropped in 2025; Q4 2025 recorded 0 Incorrect/No Show.")
 save(fig,"05_rtpi_outcomes_pooled.png")
 
 # ---- Route 14 lost km 2025 (dossier 4.1) ----

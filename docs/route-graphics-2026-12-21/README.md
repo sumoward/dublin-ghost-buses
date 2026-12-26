@@ -13,7 +13,7 @@ figure.chart figcaption{font-size:.9em;color:#555;margin-top:.35em}
 | Timetable creep Feb 2023→2025 | 15: +16.4% (+12.83 min) | 40: +2.3% | +9.5% / +7.3% by direction |
 | Actual slowdown | 27: +10.03 min | 40: +1.43 min | +9.38 min Dundrum→Kilmore (2nd worst), +6.69 back |
 | Actual vs planned Feb 2025 | E1: +10.89 min | 140: +0.68 min | +3.97 / +4.53 min |
-| RTPI Ghost+No Show pooled | Network 2.39% (345/14,459) | — | 1.55% (10/646) — audits flatter Route 14 |
+| RTPI Ghost+No Show pooled | Network 2.45% (354/14,462) | — | 1.55% (10/646) — audits flatter Route 14 |
 | Punctuality failures | 74: 19/19 periods | — | Lost km failed 30/33, EWT 27/29 |
 
 ## Charts
@@ -21,7 +21,7 @@ figure.chart figcaption{font-size:.9em;color:#555;margin-top:.35em}
 2. `02_actual_slowdown_by_route.svg` — actual journeys slowed more.
 3. `03_actual_vs_planned_2025.svg` — E1 10.9 min behind new timetable.
 4. `04_rtpi_ghost_rate_network_vs_route14.svg` — quarterly ghost+no-show %, Q2 2024 missing, Route 14 n=20–97/quarter (noisy; Q1 2025 spike = 2/20).
-5. `05_rtpi_outcomes_pooled.svg` — 297 Ghost + 48 No Show network; Route 14 9+1.
+5. `05_rtpi_outcomes_pooled.svg` — 305 Ghost + 49 No Show network (2.45%, n=14,462); Route 14 9+1.
 6. `06_route14_actual_vs_deductible_2025.svg` — 6.49% actual vs 4.32% published; 60.3% excused in P13.
 7. `07_route14_longitudinal_breaches.svg` — 2023–2025, EWT P10–13 2025 withheld.
 8. `08_punctuality_74_116.svg` — 74 failed 19/19, 116 failed 18/26.
@@ -143,3 +143,11 @@ Sampled RTPI audits only (115 audit dates, no May/Sep/Nov/Dec, no weekends). Wea
 <figure class="chart"><img width="100%" src="22_rtpi_winter_weather_bins.svg" alt="Chart 22: winter weather bins" loading="lazy" decoding="async"><figcaption>Chart 22: winter weather bins — <a href="22_rtpi_winter_weather_bins.svg">open full size</a></figcaption></figure>
 
 <figure class="chart"><img width="100%" src="23_rtpi_winter_daily_vs_cold_gust.svg" alt="Chart 23: winter daily ghost rate vs cold and gusts" loading="lazy" decoding="async"><figcaption>Chart 23: winter daily ghost rate vs cold and gusts — <a href="23_rtpi_winter_daily_vs_cold_gust.svg">open full size</a></figcaption></figure>
+
+## Correction 26 Dec 2026 — charts 04 and 05
+- Chart 04: Route 14 quarterly rate was divided by the "correct" count instead of Route 14 n
+  (build_graphics.py index bug); fixed. Q1 2025 now 10.0% (2/20, was 11.1%), Q3 2025 4.12%
+  (4/97, chart label 4.1). Network series also moved from workbook-summary totals to raw coded
+  rows, so the footnote reads 14,462 obs, matching charts 09–15.
+- Chart 05: refreshed from summary totals (297 Ghost + 48 No Show, 2.39%, n=14,459) to raw rows
+  (305 + 49 = 354, 2.45%, n=14,462); clipped subtitle shortened. Route 14 unchanged (10/646, 1.55%).
